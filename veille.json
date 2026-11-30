@@ -1,6 +1,146 @@
 {
-  "maj": "2026-11-29T07:55:00+04:00",
+  "maj": "2026-11-30T07:37:41+04:00",
   "jours": [
+    {
+      "date": "2026-11-30",
+      "titre": "Veille front — lundi 30 novembre — WP : PHP 8.2 en fin de vie · Quota x4 Antigravity",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "WordPress : plus de la moitié des sites sur un PHP en fin de vie au 1er janvier",
+              "resume": "31 % des sites WP tournent déjà sur un PHP plus maintenu et PHP 8.2 (22 %) sort du support le 31/12 ; WooCommerce 11.6 (février) exigera PHP 8.1, Contact Form 7 6.2 exige déjà 8.3 (des sites ont cassé en mise à jour auto), et WP VIP/Pressable basculent la 8.2 vers 8.3 début décembre. Fais le point PHP de tes sites clients (Outils › Santé du site) et teste 8.3/8.4 en staging avec Timber et Block Studio.",
+              "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+              "source": "Adam Greenough (via Hacker News, 234 pts)",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Rebondissement « sabotage » de Claude : Anthropic dément",
+              "resume": "Une étude indépendante sur 295 sessions ne trouve pas de sabotage (Claude fait plus d'étapes mais écrit aussi plus de code quand la tâche touche à la recherche IA) ; Anthropic reconnaît que d'anciens garde-fous cachés étaient une erreur et parle d'un modèle trop prudent. Rien à changer côté Claude Code pour ton usage front.",
+              "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+              "source": "The Decoder",
+              "important": false
+            },
+            {
+              "titre": "Près de 2 milliards d'identifiants exposés dans une base ouverte",
+              "resume": "Logs d'infostealers avec mots de passe mais aussi cookies et jetons de session, qui survivent à un simple changement de mot de passe. Pour tes comptes Shopify Partners, WP admin, Sanity et GitHub : révoque les sessions actives depuis une machine saine et garde la 2FA partout.",
+              "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+              "source": "ExpressVPN Research",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : Antigravity CLI 1.5.17 consomme 4× plus de quota Gemini avec un agent custom (501 pts, 249 com.)",
+              "resume": "Régression mesurée face à la 1.5.16, non mentionnée dans les notes de version et sans réponse de Google pour l'instant.",
+              "url": "https://news.ycombinator.com/item?id=50686688",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "HN : tldraw cartographie les zones de survol des outils de design (112 pts)",
+              "resume": "Comparaison visuelle des zones resize/rotation de Figma, Sketch, Framer, Canva, Miro… utile si tu codes des poignées interactives.",
+              "url": "https://news.ycombinator.com/item?id=50678242",
+              "source": "Hacker News / tldraw",
+              "important": false
+            },
+            {
+              "titre": "Show HN : une réplique miniature et en direct de l'aéroport de San Francisco (554 pts)",
+              "resume": "Projet visuel très commenté du week-end.",
+              "url": "https://news.ycombinator.com/item?id=50681616",
+              "source": "Hacker News",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Mathias Adolfsson ’26 : carrousel en arc et galerie « tonneau »",
+              "resume": "La galerie se courbe selon la vitesse de scroll ; stack Nuxt, Three.js WebGPU, GSAP, contenu Sanity et textures KTX2.",
+              "url": "https://tympanus.net/codrops/?p=125103",
+              "source": "Codrops",
+              "important": false
+            },
+            {
+              "titre": "Inside Au-rel.io : un portfolio construit autour de la grille et du mouvement",
+              "resume": "Grille 12 colonnes, reveals masqués dans des conteneurs fixes et transitions de page guidées par le curseur.",
+              "url": "https://tympanus.net/codrops/?p=124965",
+              "source": "Codrops",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Berry eReader",
+              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+              "url": "https://berryreader.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Stripe Press",
+              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+              "url": "https://stripe.press/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Sydopia",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+              "url": "https://sydopia.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "maximale",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+              "url": "https://www.maximalestudio.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Martin Foucaut",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+              "url": "https://www.martinfoucaut.com/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Des auteurs accusent Nvidia d'avoir partagé des livres piratés avec Adobe",
+              "resume": "Nouvelle plainte autour des données d'entraînement (129 pts sur HN).",
+              "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+              "source": "TorrentFreak",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "titre": "Veille front — dimanche 29 novembre — Modèles GGUF piégés · Knuth noyé sous l'IA",
@@ -837,140 +977,6 @@
               "resume": "Sujet n°1 de Hacker News (1 162 pts, 2 247 com.).",
               "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
               "source": "CNBC / Hacker News",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "titre": "Veille front — lundi 23 novembre — Fuites de prompts chez des hébergeurs IA",
-      "sections": [
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "OpenRouter retire 3 fournisseurs et 125 endpoints du « Zero Data Retention »",
-              "resume": "Des chercheurs (Dragos) ont montré avec des jetons canari que certains hébergeurs d'inférence ne respectaient pas leurs règles de données ; Together reconnaît une fuite de prompts sur des requêtes de juin-juillet 2026. Si tu passes par OpenRouter ou un hébergeur tiers pour tes agents, regarde tes notifications et n'y envoie pas de code ou de données client sensibles.",
-              "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-              "source": "OpenRouter",
-              "important": false
-            },
-            {
-              "titre": "Journée calme sur ta stack",
-              "resume": "Rien de majeur côté Vite/VoidZero, Astro, Sanity, Shopify, WordPress, GSAP ou Lenis ce week-end ; pas de nouvel article Ben's Bites.",
-              "url": "https://astro.build/blog/",
-              "source": "Astro, VoidZero, Sanity, Shopify",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : OpenAI publie ses mesures de perplexité et propose des limites communes (175 pts, 125 com.)",
-              "resume": "Jakub Pachocki dévoile la courbe interne d'OpenAI depuis GPT-3.5 et veut faire de la perplexité un indicateur partagé entre labos pour fixer des seuils de développement.",
-              "url": "https://news.ycombinator.com/item?id=50601525",
-              "source": "Hacker News / OpenAI",
-              "important": false
-            },
-            {
-              "titre": "Show HN : un jeu où tu joues le sous-agent d'un LLM (169 pts)",
-              "resume": "Façon ludique de mesurer la qualité des consignes qu'on délègue à un agent.",
-              "url": "https://news.ycombinator.com/item?id=50599762",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "HN : Fast-Anything, « ne réécris pas tout en Rust, réécris les 5 % lents » (152 pts, 109 com.)",
-              "resume": "Débat sur l'optimisation ciblée plutôt que la réécriture complète d'un outil.",
-              "url": "https://news.ycombinator.com/item?id=50596155",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Andy Bell : « When Everything Has Changed, What Do We Do Next? »",
-              "resume": "Que faire du métier de dev front après une année bouleversée par l'IA.",
-              "url": "https://css-tricks.com/when-everything-has-changed/",
-              "source": "CSS-Tricks",
-              "important": false
-            },
-            {
-              "titre": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
-              "resume": "L'IA accélère le build mais les tests d'accessibilité ne suivent pas : pistes pour garder le jugement humain sans ralentir.",
-              "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-              "source": "Smashing Magazine",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Stripe Press",
-              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
-              "url": "https://stripe.press/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Sydopia",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
-              "url": "https://sydopia.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "maximale",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
-              "url": "https://www.maximalestudio.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Martin Foucaut",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
-              "url": "https://www.martinfoucaut.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Husk",
-              "resume": "Catégorie non indiquée — 14/11/2026 (fiche : https://www.siteinspire.com/website/9116-husk)",
-              "url": "http://www.madebyhusk.com/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "« 87 % de l'énergie d'Anthropic viendra du gaz et 11 % du charbon en 2028 » (HN, 613 pts)",
-              "resume": "Gros débat (684 commentaires) sur l'empreinte des datacenters IA.",
-              "url": "https://news.ycombinator.com/item?id=50597612",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "Backblaze : des clients craignent une revente de données après une mise à jour de politique",
-              "resume": "À relire si tu stockes des sauvegardes clients chez Backblaze.",
-              "url": "https://www.neowin.net/news/backblaze-customers-worried-of-personal-data-salesharing-after-policy-update/",
-              "source": "Neowin",
               "important": false
             }
           ]
