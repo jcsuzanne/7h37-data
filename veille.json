@@ -1,6 +1,153 @@
 {
-  "maj": "2026-11-30T07:37:41+04:00",
+  "maj": "2026-12-01T07:41:07+04:00",
   "jours": [
+    {
+      "date": "2026-12-01",
+      "titre": "Veille front — mardi 1er décembre — WP Rocket exploité · Crypto post-quantique",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "WP Rocket : faille critique CVE-2026-125812 exploitée en masse",
+              "resume": "Exécution de code PHP à distance sans authentification sur toutes les versions avant 3.24.2, si « LazyLoad pour les images de fond CSS » ou « Héberger les polices Google localement » est activé ; attaques automatisées depuis le 26/11 (plus de 25 000 requêtes bloquées). Mets à jour en 3.24.2+ sur tes sites clients WP (ou coupe ces deux options), puis vérifie les logs et fichiers : la mise à jour ne retire pas une charge déjà déposée.",
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+              "source": "BleepingComputer / Patchstack",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Anthropic publie ses papiers sur la crypto à base de réseaux (lattices)",
+              "resume": "Un algorithme quantique quasi-polynomial contre Module-LWE, la maths sous ML-KEM et ML-DSA (standards post-quantiques du NIST) : résultat théorique, constantes énormes, sans effet pratique aujourd'hui, et aucune amélioration contre les réseaux non structurés. Rien à faire sur tes sites (TLS, Cloudflare) ; la consigne reste de continuer la migration post-quantique en mode hybride.",
+              "url": "https://mlq.ai/news/anthropics-quantum-lattice-attack-is-out-and-it-falls-far-short-of-ml-kem/",
+              "source": "MLQ.ai / Anthropic",
+              "important": false
+            },
+            {
+              "titre": "GitHub reconstruit la revue de code Copilot avec plusieurs agents, nouveau palier Max",
+              "resume": "Lite et Balanced (env. 4 min) combinent désormais plusieurs relecteurs IA de modèles différents, et Max mélange GPT-6.1 Sol et Claude Opus 5.5 avec un agent qui fusionne et filtre les remarques, pour les PR à risque, plus lent et plus cher. Attention : sans choix explicite, la revue Copilot sera facturée à l'organisation propriétaire du dépôt à partir du 30/12.",
+              "url": "https://ai.info/news/github-copilot-code-review-multi-agent-tiers",
+              "source": "GitHub (via AI.info)",
+              "important": false
+            },
+            {
+              "titre": "Gemini 4 Carbon double de prix aujourd'hui",
+              "resume": "Fin de la promo : Carbon passe de 2/10 $ à 4/20 $ par million de tokens (entrée/sortie), Neon reste à 3/15 $ et Hydrogen à 1,50/7,50 $. Si tu passes par l'API Gemini ou Antigravity en complément de Claude, revois le modèle par défaut.",
+              "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+              "source": "Simon Willison",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : l'adoption du chiffrement post-quantique vue par Cloudflare Radar (410 pts, 215 com.)",
+              "resume": "Le tableau de bord qui a resservi toute la journée pour jauger l'annonce d'Anthropic : la part du trafic déjà en échange de clés hybride.",
+              "url": "https://news.ycombinator.com/item?id=50693569",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "HN : « If you want failover to work well, use it often » (523 pts, 139 com.)",
+              "resume": "Un basculement qu'on ne teste jamais ne marche pas le jour J : bon rappel pour tes fallbacks CDN et hébergement clients.",
+              "url": "https://news.ycombinator.com/item?id=50689816",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "HN : un LLM dont Gemini 4 a écrit les poids initiaux sous forme de code (398 pts)",
+              "resume": "Expérience étonnante où 97 % des octets du modèle de départ sont générés par du code écrit par l'IA.",
+              "url": "https://news.ycombinator.com/item?id=50699217",
+              "source": "Hacker News",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Code-driven AI illustrations are more useful than images from dedicated image models",
+              "resume": "Simon Willison montre que les LLM récents produisent des illustrations SVG/code soignées et surtout éditables, mieux que les modèles d'images pour itérer : utile pour tes visuels de sites créatifs.",
+              "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+              "source": "Simon Willison",
+              "important": false
+            },
+            {
+              "titre": "Cloth Simulation with XBPD",
+              "resume": "Simulation de tissu temps réel expliquée pas à pas, avec démos interactives : de quoi nourrir un effet WebGL de drapé.",
+              "url": "https://ricar.do/2026/11/26/cloth-sim.html",
+              "source": "ricar.do (via Hacker News)",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Berry eReader",
+              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+              "url": "https://berryreader.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Stripe Press",
+              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+              "url": "https://stripe.press/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Sydopia",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+              "url": "https://sydopia.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "maximale",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+              "url": "https://www.maximalestudio.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Martin Foucaut",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+              "url": "https://www.martinfoucaut.com/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "easyDNS piraté : données clients et clés AWS exposées",
+              "resume": "Si un client a ses domaines ou DNS chez easyDNS, prévois une rotation des accès et surveille le phishing.",
+              "url": "https://certi.news/en/article/18813",
+              "source": "certi.news",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "titre": "Veille front — lundi 30 novembre — WP : PHP 8.2 en fin de vie · Quota x4 Antigravity",
@@ -837,146 +984,6 @@
               "resume": "Selon des mémos internes cités par Reuters, la panne a poussé Microsoft à mobiliser ses équipes en urgence.",
               "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
               "source": "Reuters",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "titre": "Veille front — mardi 24 novembre — Backdoor WP bloquée · Ladybird en alpha",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "WordPress : 6 plugins WP connect backdoorés, stoppés avant diffusion",
-              "resume": "Le 22/11, le compte WordPress.org de l'éditeur (Air WP Sync, WP Sync for Notion, add-ons CF7 vers Airtable/Notion, Brevo pour Gravity Forms, Orders Sync to Airtable) a servi à pousser un module qui exécute du PHP à distance ; le délai de publication et le relecteur automatique de « Protect The Shire » l'ont bloqué et les 6 plugins sont fermés sans version corrigée. Si un client en utilise un, vérifie qu'aucune version listée n'est installée et prévois un remplaçant.",
-              "url": "https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold/",
-              "source": "Wordfence",
-              "important": false
-            },
-            {
-              "titre": "Rattrapage : WordPress 7.1.5, release de sécurité (18/11)",
-              "resume": "20 correctifs (SQL injection via le Customizer, XSS stockées, fuites d'e-mails par l'API REST…), rétroportés jusqu'à 4.7 : à appliquer sur tous tes sites clients si l'auto-update n'est pas actif. La 7.2 RC2 inclut les fixes, sortie finale prévue le 8 décembre.",
-              "url": "https://wordpress.org/news/2026/11/wordpress-7-1-5-release/",
-              "source": "WordPress.org",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Ladybird passe en alpha (macOS et Linux)",
-              "resume": "Premier navigateur avec un moteur entièrement neuf (pas un fork) utilisable sans compiler, avec mises à jour automatiques, WebDriver et protocole DevTools Firefox. Teste tes sites dedans et remonte ce qui casse depuis le navigateur.",
-              "url": "https://ladybird.org/posts/alpha/",
-              "source": "Ladybird",
-              "important": false
-            },
-            {
-              "titre": "GLM-5.4 de Z.ai, premier « loop transformer » orienté code",
-              "resume": "Environ 750 B paramètres dont 28 couches exécutées deux fois ; dispo seulement via le GLM Coding Plan (utilisable dans Claude Code avec le modèle glm-5.4), sans benchmarks publiés, API ni poids ouverts pour l'instant. À surveiller, pas de quoi changer d'outil aujourd'hui.",
-              "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-              "source": "Simon Willison",
-              "important": false
-            },
-            {
-              "titre": "Calme côté Vite/VoidZero, Astro, Sanity, Shopify, GSAP et Lenis",
-              "resume": "Aucune version majeure ni changement de tarif ou de licence depuis hier ; pas de nouvel article Ben's Bites.",
-              "url": "https://astro.build/blog/",
-              "source": "Astro, VoidZero, Sanity, Shopify",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : guide débutant pour l'IA locale avec Inkling, Qwen et Unsloth (700 pts, 280 com.)",
-              "resume": "Mise en route d'un modèle local pour coder sans API.",
-              "url": "https://news.ycombinator.com/item?id=50603845",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "HN : « Don't keep your SSH keys on disk » (73 pts, 59 com.)",
-              "resume": "À méditer après les vers npm qui volent clés et tokens sur les postes de dev.",
-              "url": "https://news.ycombinator.com/item?id=50609579",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Choreographing Kinetic Typography on Scroll with GSAP",
-              "resume": "Antoine Wodniack détaille une typo cinétique au scroll : ScrollTrigger, ease SlowMo, CustomEase, SplitText, traînées colorées et final Physics2D, avec Lenis.",
-              "url": "https://tympanus.net/codrops/?p=125579",
-              "source": "Codrops",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Berry eReader",
-              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
-              "url": "https://berryreader.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Stripe Press",
-              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
-              "url": "https://stripe.press/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Sydopia",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
-              "url": "https://sydopia.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "maximale",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
-              "url": "https://www.maximalestudio.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Martin Foucaut",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
-              "url": "https://www.martinfoucaut.com/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "Nvidia réintègre Jensen Huang comme CEO",
-              "resume": "Sujet n°1 de Hacker News (1 162 pts, 2 247 com.).",
-              "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-              "source": "CNBC / Hacker News",
               "important": false
             }
           ]
