@@ -1,6 +1,126 @@
 {
-  "maj": "2026-12-01T07:41:07+04:00",
+  "maj": "2026-12-02T07:41:08+04:00",
   "jours": [
+    {
+      "date": "2026-12-02",
+      "titre": "Veille front — mercredi 2 décembre — Cursor devient Grok Build · Cache Claude à 5 min",
+      "sections": [
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Cursor devient Grok Build",
+              "resume": "SpaceXSI (ex-xAI, propriétaire de Cursor depuis août) renomme l'éditeur en Grok Build : l'app desktop garde l'IDE, les sessions et les modèles tiers, avec une fenêtre d'agents réécrite (3x plus réactive) et un TUI qui importe ta config Claude Code via /import-claude. Si tu tagges @Cursor dans GitHub ou Slack, passe à @Build à partir du 7 décembre.",
+              "url": "https://grok.com/news/cursor-is-now-grok-build",
+              "source": "Grok (SpaceXSI)",
+              "important": false
+            },
+            {
+              "titre": "Le cache de prompt Claude expire après 5 min : 23 % de la facture des agents de code",
+              "resume": "Sur 30 jours de trafic (Claude Code, OpenCode, Codex…), Requesty mesure que reconstruire le cache après une pause de plus de 5 min pèse 23 % de la facture Claude, contre 9 % chez GPT dont le cache tient 30 min. Ça te concerne surtout si tu passes par l'API à l'usage : les pauses de 5 à 10 min coûtent le plus, et des pings keep-alive ou le TTL 1 h posé dès le premier tour réduisent l'écart.",
+              "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+              "source": "Requesty",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : « Anthropic suspended us in the most critical time of the year » (288 pts, 209 com.)",
+              "resume": "Une startup d'agents SAV pour e-commerce a perdu l'accès à Opus 5.5 en pleine semaine post-Black Friday : sa suite de tests d'évaluation avait été prise pour de la distillation. Leur fallback multi-fournisseurs a évité la casse, d'où le débat sur la dépendance à un seul modèle.",
+              "url": "https://news.ycombinator.com/item?id=50716345",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "HN : Advent of Code 2026 est lancé (700 pts, 313 com.)",
+              "resume": "Le calendrier de puzzles de décembre a ouvert ce matin, avec le débat habituel sur l'usage des LLM au classement.",
+              "url": "https://news.ycombinator.com/item?id=50714945",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "Show HN : draftmux, une interface pour retoucher les textes écrits par ton agent de code (171 pts)",
+              "resume": "Un éditeur pour relire et polir messages de commit, descriptions de PR et docs générés par l'agent avant de les publier.",
+              "url": "https://news.ycombinator.com/item?id=50713581",
+              "source": "Hacker News",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Choreographing Kinetic Typography on Scroll with GSAP",
+              "resume": "Antoine Wodniack détaille le timing et les easings d'une typo cinétique pilotée par une timeline GSAP et ScrollTrigger : directement transposable dans tes sites Lenis + GSAP.",
+              "url": "https://tympanus.net/codrops/?p=125579",
+              "source": "Codrops",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Berry eReader",
+              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+              "url": "https://berryreader.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Stripe Press",
+              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+              "url": "https://stripe.press/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Sydopia",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+              "url": "https://sydopia.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "maximale",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+              "url": "https://www.maximalestudio.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Martin Foucaut",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+              "url": "https://www.martinfoucaut.com/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "De fausses apps Meta Ads Manager validées par l'App Store, dont deux en pub Apple n°1",
+              "resume": "Des clones de phishing ont passé la revue Apple et tourné comme publicité en tête de recherche (348 pts sur HN) : prudence si tes clients gèrent leurs pubs Meta depuis l'iPhone.",
+              "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+              "source": "husseinsaleh.com (via Hacker News)",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "titre": "Veille front — mardi 1er décembre — WP Rocket exploité · Crypto post-quantique",
@@ -837,153 +957,6 @@
               "resume": "Nouveau résultat mathématique obtenu avec l'IA après Riemann ; Google publie aussi ses papiers « Cogentic » sur la factorisation et des rumeurs non vérifiées circulent sur Reddit.",
               "url": "https://news.ycombinator.com/item?id=50637220",
               "source": "Hacker News / OpenAI",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "titre": "Veille front — mercredi 25 novembre — Riemann prouvé en Lean · Quad9 quitte la France",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "@sanity/astro 4.0 : ESM only et Visual Editing sans React (rattrapage du 16/11)",
-              "resume": "Nouvelle version majeure de l'intégration officielle Sanity pour Astro : le paquet passe en ESM uniquement, le Visual Editing ne dépend plus de React, avec en expérimental le rafraîchissement de l'aperçu en place et des loaders de collections live. La 4.1 (17/11) ajoute un composant <SanityImage> qui passe par astro:assets en respectant crop et hotspot du Studio. À tester sur ton projet Astro + Sanity avant de bumper : vérifie ta config CJS et ton cache R2 devant le CDN images.",
-              "url": "https://www.sanity.io/docs/changelog",
-              "source": "Sanity",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "L'hypothèse de Riemann prouvée et vérifiée en Lean",
-              "resume": "Le 20/11, le mathématicien Levent Alpöge a publié une preuve de l'hypothèse de Riemann sous forme de bibliothèque Lean de 17 millions de lignes ; le Lean FRO et Mathlib certifient qu'elle est correcte. Ben's Bites la décrit comme six semaines de travail avec Claude : le signal le plus fort à ce jour sur ce que des agents de code peuvent tenir sur un très gros chantier vérifiable.",
-              "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-              "source": "Lean FRO / Mathlib",
-              "important": false
-            },
-            {
-              "titre": "Quad9 (9.9.9.9) coupé pour les utilisateurs français depuis hier 9 h",
-              "resume": "Condamné à bloquer des sites pirates pour beIN, le résolveur DNS refuse désormais toutes les requêtes géolocalisées en France (avec des erreurs de géoIP dans les deux sens). Si un poste, une box ou un serveur client en France pointe sur 9.9.9.9 ou 149.112.112.112, change de résolveur, sinon plus rien ne se résout.",
-              "url": "https://quad9.net/fr/news/blog/quad9-service-deactivation-in-france/",
-              "source": "Quad9",
-              "important": true
-            },
-            {
-              "titre": "Ben's Bites : Commitment issues (app edition)",
-              "resume": "Ben Tossell s'est fait ses propres petits outils (horloge multi-fuseaux en barre de menu, extension Chrome avec aperçu de liens, split view, sélecteur d'onglets) plutôt que d'enchaîner les apps. L'idée utile pour toi : un logiciel « pour une seule personne » se demande à l'agent, à qui on fait ensuite installer, utiliser et tester l'outil comme un vrai utilisateur.",
-              "url": "https://www.bensbites.com/p/commitment-issues-app-edition",
-              "source": "Ben's Bites",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « LLM agents work for their parent companies, not for you » (720 pts, 306 com.)",
-              "resume": "Un dev raconte que Claude a refusé de contourner un challenge anti-bot de Bandcamp tout en acceptant de télécharger depuis YouTube ; gros débat sur les garde-fous des agents et les modèles locaux.",
-              "url": "https://news.ycombinator.com/item?id=50627340",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "HN : « 2035 came early », Linux compilé en WebAssembly dans un onglet (841 pts)",
-              "resume": "trynix.dev passe sur unkernel : n'importe quel paquet Nix, y compris des apps graphiques et Firefox, tourne dans le navigateur avec WebGL2, son et réseau.",
-              "url": "https://news.ycombinator.com/item?id=50624497",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Golden at Sunset, Olive at Night : le making-of du portfolio de Brandon Yasin",
-              "resume": "Site pensé comme un livre de cartes zoomables (clip-path piloté par une variable CSS animée par GSAP, une seule CustomEase) et thème qui suit l'heure locale : olive la nuit, doré au lever et au coucher du soleil.",
-              "url": "https://tympanus.net/codrops/?p=124097",
-              "source": "Codrops",
-              "important": false
-            },
-            {
-              "titre": "Using Fallbacks for a Robust Front-End",
-              "resume": "Steve Frenzel passe en revue les replis à prévoir (CSS, JS, réseau, contenu) pour qu'une erreur reste discrète ou soit clairement signalée à l'utilisateur.",
-              "url": "https://css-tricks.com/using-frontend-fallbacks/",
-              "source": "CSS-Tricks",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Berry eReader",
-              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
-              "url": "https://berryreader.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Stripe Press",
-              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
-              "url": "https://stripe.press/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Sydopia",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
-              "url": "https://sydopia.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "maximale",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
-              "url": "https://www.maximalestudio.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Martin Foucaut",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
-              "url": "https://www.martinfoucaut.com/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "Le portage PC non officiel de GTA 6 (Leonida) banni de GitHub (HN, 287 pts, 490 com.)",
-              "resume": "Le dépôt du projet de recompilation a été retiré pendant que son développeur principal était en cours ; débat sur les DMCA et la dépendance à GitHub.",
-              "url": "https://news.ycombinator.com/item?id=50622638",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "Microsoft déclenche un « Code Red » après une panne historique",
-              "resume": "Selon des mémos internes cités par Reuters, la panne a poussé Microsoft à mobiliser ses équipes en urgence.",
-              "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
-              "source": "Reuters",
               "important": false
             }
           ]
