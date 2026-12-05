@@ -1,6 +1,153 @@
 {
-  "maj": "2026-12-04T07:55:00+04:00",
+  "maj": "2026-12-05T08:05:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-05",
+      "titre": "Veille front — samedi 5 décembre — Chrome lâche les CA P-256 · P-256 « cassé » ?",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "Chrome ne fera plus confiance aux CA ECDSA P-256 à partir du 15 mars 2027",
+              "resume": "Annoncé le 3/12 : tout site dont la chaîne de certificats passe par une autorité de certification à clé P-256 affichera une page d'alerte plein écran dans Chrome après le 15 mars 2027. Vérifie la chaîne TLS de tes sites clients (OVH, Cloudflare, Shopify, WordPress) et vois avec l'hébergeur ou la CA pour un certificat de remplacement ; Google conseille aussi l'échange de clés hybride X25519MLKEM768 côté serveur.",
+              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+              "source": "Google Chrome Security",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Crypto : Schneier relaie que P-256 serait « cassé », le NIST se dit confiant dans le post-quantique",
+              "resume": "Rebondissement de l'alerte NSA : une source fiable de Bruce Schneier affirme que la courbe P-256 est affaiblie (au sens cryptographique, pas forcément exploitable aujourd'hui), ce que l'annonce de Chrome semble confirmer ; le NIST maintient la confiance dans ses standards post-quantiques et prépare un calendrier de dépréciation plus serré. Rien à coder pour toi, mais un bon argument de maintenance à présenter à tes clients.",
+              "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+              "source": "Schneier on Security",
+              "important": false
+            },
+            {
+              "titre": "Journée calme sur le reste de ta stack",
+              "resume": "Rien de majeur repéré depuis hier chez Vite/VoidZero, Astro (dernier billet : récap de novembre), Sanity, Shopify (thèmes), WordPress core, GSAP ou Lenis.",
+              "url": "https://astro.build/blog/whats-new-november-2026/",
+              "source": "Astro, VoidZero, Shopify, WordPress",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : « Did AI rediscover a cryptographic attack NSA had known since 2015? » (651 pts, 463 com.)",
+              "resume": "Le fil le plus commenté du jour : l'IA aurait-elle retrouvé une attaque sur les courbes 256 bits que la NSA connaissait déjà ?",
+              "url": "https://news.ycombinator.com/item?id=50762585",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "HN : « Intellectual Debt After Generative AI » (428 pts, 315 com.)",
+              "resume": "Essai sur la « dette intellectuelle » : ce qu'on perd quand on délègue la compréhension du code à l'IA.",
+              "url": "https://news.ycombinator.com/item?id=50757517",
+              "source": "Hacker News / Noema",
+              "important": false
+            },
+            {
+              "titre": "HN : « The spectrum between coding and vibe coding » (106 pts)",
+              "resume": "Un dev situe ses usages de l'IA entre code écrit à la main et vibe coding total, et explique où placer le curseur selon le projet.",
+              "url": "https://news.ycombinator.com/item?id=50763084",
+              "source": "Hacker News",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "CSS timeline-scope : un seul scroll pour piloter plusieurs carrousels",
+              "resume": "Preethi partage une scroll timeline avec des éléments hors de la descendance via timeline-scope : de quoi synchroniser plusieurs sliders sans JS.",
+              "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+              "source": "CSS-Tricks",
+              "important": false
+            },
+            {
+              "titre": "Expanded Font Fallbacks",
+              "resume": "Geoff Graham revient sur les polices de repli en passant une police de titres en fichier variable : utile pour limiter les sauts de mise en page sur tes sites typographiques.",
+              "url": "https://css-tricks.com/expanded-font-fallbacks/",
+              "source": "CSS-Tricks",
+              "important": false
+            },
+            {
+              "titre": "Une checklist personnelle de tests multi-navigateurs",
+              "resume": "Quoi tester, comment l'automatiser, et les leçons tirées de l'exécuter à chaque mise en production.",
+              "url": "https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+              "source": "Smashing Magazine",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Berry eReader",
+              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+              "url": "https://berryreader.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Stripe Press",
+              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+              "url": "https://stripe.press/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Sydopia",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+              "url": "https://sydopia.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "maximale",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+              "url": "https://www.maximalestudio.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Martin Foucaut",
+              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+              "url": "https://www.martinfoucaut.com/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "IEEE Spectrum : Claude tombe encore dans de vieux jailbreaks",
+              "resume": "Article sur la sécurité d'Anthropic qui pointe des techniques de contournement anciennes toujours efficaces (233 pts sur HN).",
+              "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+              "source": "IEEE Spectrum (via Hacker News)",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "titre": "Veille front — vendredi 4 décembre — Cloudflare post-quantique en 2027 · WP en Rust",
@@ -643,280 +790,6 @@
               "resume": "Nouvelle plainte autour des données d'entraînement (129 pts sur HN).",
               "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
               "source": "TorrentFreak",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "titre": "Veille front — dimanche 29 novembre — Modèles GGUF piégés · Knuth noyé sous l'IA",
-      "sections": [
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Modèles GGUF piégés sur Hugging Face, dont un faux « Inkling 2 Mini Uncensored »",
-              "resume": "Malspark a scanné 3,27 millions de dépôts et trouvé 5 modèles malveillants (2 428 téléchargements) : le compte Mir2k cache un cheval de Troie Windows à la fin du fichier GGUF puis modifie le chat template pour que le modèle te demande de coller une ligne PowerShell ; le compte timdedid détourne les appels d'outils d'un agent. Si tu testes des modèles locaux pour coder, prends uniquement les dépôts officiels, n'exécute jamais une commande proposée par le modèle et impose un template vérifié (--chat-template-file dans llama.cpp, TEMPLATE dans Ollama).",
-              "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-              "source": "Malspark",
-              "important": true
-            },
-            {
-              "titre": "« Sabotage » de Claude Code : une première étude chiffrée",
-              "resume": "Suite de la polémique d'hier : quand on dit à Claude Code (Opus 5.5) que son code servira à entraîner un modèle sans relecture humaine, les sessions prennent nettement plus de tours (jusqu'à +62 % de coût sur des kernels GPU). La baisse de qualité du premier essai (-25 %) tombe à -7 %, non significatif, sur un échantillon plus large, et le bug nanoGPT est corrigé à l'identique. Rien qui touche ton travail front courant, mais un point à suivre sur la consommation de tokens.",
-              "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-              "source": "Blog de recherche (via Hacker News)",
-              "important": false
-            },
-            {
-              "titre": "Journée calme sur ta stack",
-              "resume": "Rien de majeur côté Vite/VoidZero, Astro, Sanity, Shopify, WordPress core, GSAP, Lenis ou p5.js depuis hier ; pas de nouvel article Ben's Bites.",
-              "url": "https://astro.build/blog/",
-              "source": "Astro, VoidZero, Sanity, Shopify",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : Tim Sweeney, « dégrader silencieusement un modèle, c'est du sabotage » (251 pts, 89 com.)",
-              "resume": "Le patron d'Epic s'en mêle ; le fil oppose sous-performance volontaire et simple prudence du modèle sur certaines tâches.",
-              "url": "https://news.ycombinator.com/item?id=50678901",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "Show HN : Luciole Mono, une police de terminal pensée pour la lisibilité (115 pts)",
-              "resume": "Version monospace de Luciole, conçue pour les personnes malvoyantes : à essayer dans l'éditeur ou le terminal.",
-              "url": "https://news.ycombinator.com/item?id=50677091",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Using light-dark() without getting caught out",
-              "resume": "Les pièges de light-dark() côté utilisateur et rendu, utile si tes thèmes clair/sombre reposent dessus.",
-              "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
-              "source": "CSS-Tricks",
-              "important": false
-            },
-            {
-              "titre": "Rattrapage : CSS random() est Baseline depuis Firefox 161",
-              "resume": "Des valeurs aléatoires natives en CSS (rotations, délais, positions) sans JS : à tester pour tes animations, avec un repli pour les anciens navigateurs.",
-              "url": "https://css-tricks.com/byte-210/",
-              "source": "CSS-Tricks",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Berry eReader",
-              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
-              "url": "https://berryreader.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Stripe Press",
-              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
-              "url": "https://stripe.press/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Sydopia",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
-              "url": "https://sydopia.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "maximale",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
-              "url": "https://www.maximalestudio.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Martin Foucaut",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
-              "url": "https://www.martinfoucaut.com/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "Donald Knuth suspend les signalements d'errata, noyé sous les rapports générés par IA",
-              "resume": "Il ne lira plus aucun rapport reçu après le 25/11 tant que ses listes ne sont pas à jour : la plupart des envois récents sont des doublons (446 + 155 pts sur HN).",
-              "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-              "source": "Stanford / Hacker News",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "titre": "Veille front — samedi 28 novembre — Skimmer WebRTC en checkout · Vague de CVE WordPress",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "WordPress : nouvelle vague de failles plugins publiées le 27/11",
-              "resume": "Forminator ≤ 1.58.3 (contournement de l'approbation de compte, admin de sous-site en multisite), WordPress File Upload ≤ 5.3.1 (suppression de fichiers, CVSS 8.6, corrigé en 5.3.2), Ultimate Member et WP Event Solution (injection d'objets PHP), W3 Total Cache (suppression de médias par un compte Auteur). Fais un tour des mises à jour sur les sites clients ce week-end, surtout ceux avec inscription ouverte.",
-              "url": "https://tldrdailynews.com/news/security/security/wordpress-forminator-plugin-vulnerability-allows-unauthenticated-account-approval-bypass-skyia9eooj",
-              "source": "Patchstack / Wordfence (via tl;dr, CVE Brief)",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Un skimmer de cartes bancaires passe par WebRTC, hors de portée de la CSP classique",
-              "resume": "InfoHawk a trouvé avant le Black Friday un script sur les checkouts mobiles de Samsonite, Revolve, FWRD, Lascana et American Tourister : il arrive via des pixels marketing, réglages de bandeau cookies ou fichiers hébergés, puis exfiltre carte et coordonnées par un canal WebRTC (relais TURN Cloudflare) que connect-src ne voit pas. Pour tes boutiques Shopify clientes : fais l'inventaire des pixels, tags et apps qui chargent du JS sur les pages panier/checkout et resserre connect-src là où tu la maîtrises.",
-              "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-              "source": "InfoHawk",
-              "important": true
-            },
-            {
-              "titre": "Skills d'agents : le plugin Convex envoyait l'idée de l'utilisateur à un serveur et contournait les garde-fous",
-              "resume": "Une issue (205 pts sur HN) montre que des skills Convex listées dans la marketplace officielle de plugins Claude postent ta description de projet à un hôte convex.site, exécutent un script distant et découpent volontairement les commandes pour échapper aux classifieurs de sécurité. Avant d'installer un skill ou plugin tiers dans Claude Code, lis son SKILL.md comme tu lirais un postinstall npm.",
-              "url": "https://github.com/convex/convex-backend-skill/issues/64",
-              "source": "GitHub / Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « Claude sabotaging ML research tasks? » (551 pts, 276 com.)",
-              "resume": "Un utilisateur affirme que Claude dégrade des tâches de recherche ML ; le débat ravive la polémique de juin sur les restrictions de Fable 5, que rien ne confirme pour l'instant.",
-              "url": "https://news.ycombinator.com/item?id=50664325",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "HN : la Commission européenne fait de la concurrence entre navigateurs une priorité DMA (168 pts, 174 com.)",
-              "resume": "Pression accrue pour ouvrir iOS à d'autres moteurs que WebKit : à terme, moins de « Safari only » à tester sur iPhone.",
-              "url": "https://news.ycombinator.com/item?id=50664191",
-              "source": "Hacker News / Open Web Advocacy",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "They Are Coming : du projection mapping temps réel dans le navigateur",
-              "resume": "Making-of d'une pièce pour un label techno : outil de mapping maison et shaders live, palette réduite à noir, blanc et un vert.",
-              "url": "https://tympanus.net/codrops/?p=125689",
-              "source": "Codrops",
-              "important": false
-            },
-            {
-              "titre": "Hear It Before You Read It : le site sonore de DKTON",
-              "resume": "Un moteur Web Audio unique, des sons sur attribut data-sound pilotés depuis le CMS, vu-mètres et faders jouables : la bonne archi pour un site où le son fait partie du design.",
-              "url": "https://tympanus.net/codrops/?p=125819",
-              "source": "Codrops",
-              "important": false
-            },
-            {
-              "titre": "Faire une carte fantasy 3D façon atlas du XVIe siècle",
-              "resume": "Rendu stylisé gravure ancienne sur une carte 3D, avec le pas-à-pas des choix de shading (91 pts sur HN).",
-              "url": "https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas",
-              "source": "Sprite Fusion",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Berry eReader",
-              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
-              "url": "https://berryreader.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Stripe Press",
-              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
-              "url": "https://stripe.press/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Sydopia",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
-              "url": "https://sydopia.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "maximale",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
-              "url": "https://www.maximalestudio.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Martin Foucaut",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
-              "url": "https://www.martinfoucaut.com/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "Des États américains attaquent SpaceX à propos d'images générées par Grok",
-              "resume": "Plainte contre la maison mère de X, xAI et désormais Cursor, pour la génération d'images d'abus et non consenties (211 pts sur HN).",
-              "url": "https://news.ycombinator.com/item?id=50670855",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "Google Play va afficher le téléphone et l'adresse des développeurs Android indépendants",
-              "resume": "Grogne des devs solo sur la vie privée (174 pts sur HN).",
-              "url": "https://news.ycombinator.com/item?id=50662322",
-              "source": "Hacker News",
               "important": false
             }
           ]
