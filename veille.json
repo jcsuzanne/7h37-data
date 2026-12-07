@@ -1,6 +1,146 @@
 {
- "maj": "2026-12-06T07:44:53+04:00",
+ "maj": "2026-12-07T07:44:34+04:00",
  "jours": [
+  {
+   "date": "2026-12-07",
+   "titre": "Veille front — lundi 7 décembre — WordPress 7.2 demain · Copilot Fusion n°1",
+   "sections": [
+    {
+     "id": "stack",
+     "label": "Ta stack",
+     "items": [
+      {
+       "titre": "WordPress 7.2 sort demain, mardi 8 décembre (15:00 UTC, 19:00 à La Réunion)",
+       "resume": "Dernière version majeure de l'année : nouveau thème par défaut Ipsum, Secrets API, « sudo mode » et mots de passe d'application renforcés, style des champs de formulaire dans les styles globaux, suggestions dans les Notes. Teste-la en staging sur tes thèmes Timber / Block Studio avant de laisser passer les mises à jour auto chez tes clients.",
+       "url": "https://www.dreamhost.com/blog/wordpress-7-2/",
+       "source": "DreamHost / Make WordPress Core",
+       "important": true
+      }
+     ]
+    },
+    {
+     "id": "essentiel",
+     "label": "L'essentiel",
+     "items": [
+      {
+       "titre": "Copilot Fusion passe n°1 de l'index des agents de code d'Artificial Analysis",
+       "resume": "Avec la v2.1 de l'index (4/12), l'orchestrateur multi-modèles de GitHub Copilot (Claude + OpenAI) prend la tête à 60 points pour 4,13 $ par tâche, contre 12,61 $ pour Claude Code avec Opus 5.5 ; Nadella en fait un argument commercial. Si tu paies Claude Code à l'usage via l'API, c'est un repère de coût à garder en tête, même si la mesure ne reflète pas les abonnements.",
+       "url": "https://finance.yahoo.com/technology/ai/articles/satya-nadella-says-copilot-fusion-165149832.html",
+       "source": "Yahoo Finance / Artificial Analysis",
+       "important": false
+      },
+      {
+       "titre": "Journée calme sur le reste de ta stack",
+       "resume": "Rien de majeur depuis hier chez Vite/VoidZero, Astro, Sanity, Shopify (thèmes), GSAP ou Lenis.",
+       "url": "https://voidzero.dev/",
+       "source": "VoidZero, Astro, Sanity, Shopify",
+       "important": false
+      }
+     ]
+    },
+    {
+     "id": "communaute",
+     "label": "Ça parle chez les devs",
+     "items": [
+      {
+       "titre": "HN : « LLM UI smells and how to avoid them » (565 pts, 256 com.)",
+       "resume": "Liste des défauts récurrents des interfaces générées par IA (dégradés violets, cartes partout, emojis…) et comment les éviter : utile pour relire ce que produit ton agent.",
+       "url": "https://news.ycombinator.com/item?id=50783703",
+       "source": "Hacker News",
+       "important": false
+      },
+      {
+       "titre": "HN : « Local models are good enough now » (463 pts, 393 com.)",
+       "resume": "Retour d'expérience sur des modèles locaux assez bons pour le quotidien ; le fil débat coût, matériel et limites face aux modèles hébergés.",
+       "url": "https://news.ycombinator.com/item?id=50783316",
+       "source": "Hacker News",
+       "important": false
+      },
+      {
+       "titre": "Méfiance P-256 de Chrome : c'est la clé de l'intermédiaire qui compte, pas celle de ton site",
+       "resume": "Précision utile au dossier de la semaine : ce que Chrome rejettera en mars 2027, c'est une chaîne signée par une CA à clé P-256, pas un certificat de site en ECDSA P-256. Vérifie l'intermédiaire, pas ta propre clé.",
+       "url": "https://news.ycombinator.com/item?id=50762109",
+       "source": "Hacker News / cybersecuritynewsreport.com",
+       "important": false
+      }
+     ]
+    },
+    {
+     "id": "creatif",
+     "label": "Côté créatif",
+     "items": [
+      {
+       "titre": "Strings in text-overflow : un texte tronqué sur mesure",
+       "resume": "Daniel Schwarz montre text-overflow avec une chaîne personnalisée à la place des points de suspension (« → », « lire la suite »…).",
+       "url": "https://css-tricks.com/css-text-overflow-strings/",
+       "source": "CSS-Tricks",
+       "important": false
+      },
+      {
+       "titre": "Using light-dark() without getting caught out",
+       "resume": "Les pièges de rendu et d'accessibilité de light-dark() quand on s'appuie dessus pour tout le thème clair/sombre.",
+       "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+       "source": "CSS-Tricks",
+       "important": false
+      }
+     ]
+    },
+    {
+     "id": "siteinspire",
+     "label": "Siteinspire",
+     "items": [
+      {
+       "titre": "Berry eReader",
+       "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+       "url": "https://berryreader.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Stripe Press",
+       "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+       "url": "https://stripe.press/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Sydopia",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+       "url": "https://sydopia.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "maximale",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+       "url": "https://www.maximalestudio.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Martin Foucaut",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+       "url": "https://www.martinfoucaut.com/",
+       "source": "Siteinspire",
+       "important": false
+      }
+     ]
+    },
+    {
+     "id": "buzz",
+     "label": "Buzz / bad buzz",
+     "items": [
+      {
+       "titre": "TrojanPony : de faux skills Claude Code installent un voleur de mots de passe sur Windows",
+       "resume": "Des copies « améliorées » de skills populaires (ponytail-improved, agents-council, andrej-karpathy-skills) lancent le malware MopsStealer ; près de 500 dépôts GitHub touchés et une copie passait encore les scans de skills.sh. N'installe des skills que depuis le dépôt d'origine et vérifie ~/.claude/skills et ~/.claude/plugins.",
+       "url": "https://www.notebookcheck.net/Fake-Claude-Code-skills-install-a-Windows-password-stealer.1462721.0.html",
+       "source": "Notebookcheck / AIR",
+       "important": false
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "titre": "Veille front — dimanche 6 décembre — Crypto : Anthropic + OpenAI · Mistral Vibe",
@@ -83,11 +223,41 @@
      "id": "siteinspire",
      "label": "Siteinspire",
      "items": [
-      {"titre": "Berry eReader", "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)", "url": "https://berryreader.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Stripe Press", "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)", "url": "https://stripe.press/", "source": "Siteinspire", "important": false},
-      {"titre": "Sydopia", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)", "url": "https://sydopia.com/", "source": "Siteinspire", "important": false},
-      {"titre": "maximale", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)", "url": "https://www.maximalestudio.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Martin Foucaut", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)", "url": "https://www.martinfoucaut.com/", "source": "Siteinspire", "important": false}
+      {
+       "titre": "Berry eReader",
+       "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+       "url": "https://berryreader.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Stripe Press",
+       "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+       "url": "https://stripe.press/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Sydopia",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+       "url": "https://sydopia.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "maximale",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+       "url": "https://www.maximalestudio.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Martin Foucaut",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+       "url": "https://www.martinfoucaut.com/",
+       "source": "Siteinspire",
+       "important": false
+      }
      ]
     },
     {
@@ -200,11 +370,41 @@
      "id": "siteinspire",
      "label": "Siteinspire",
      "items": [
-      {"titre": "Berry eReader", "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)", "url": "https://berryreader.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Stripe Press", "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)", "url": "https://stripe.press/", "source": "Siteinspire", "important": false},
-      {"titre": "Sydopia", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)", "url": "https://sydopia.com/", "source": "Siteinspire", "important": false},
-      {"titre": "maximale", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)", "url": "https://www.maximalestudio.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Martin Foucaut", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)", "url": "https://www.martinfoucaut.com/", "source": "Siteinspire", "important": false}
+      {
+       "titre": "Berry eReader",
+       "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+       "url": "https://berryreader.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Stripe Press",
+       "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+       "url": "https://stripe.press/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Sydopia",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+       "url": "https://sydopia.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "maximale",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+       "url": "https://www.maximalestudio.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Martin Foucaut",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+       "url": "https://www.martinfoucaut.com/",
+       "source": "Siteinspire",
+       "important": false
+      }
      ]
     },
     {
@@ -304,11 +504,41 @@
      "id": "siteinspire",
      "label": "Siteinspire",
      "items": [
-      {"titre": "Berry eReader", "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)", "url": "https://berryreader.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Stripe Press", "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)", "url": "https://stripe.press/", "source": "Siteinspire", "important": false},
-      {"titre": "Sydopia", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)", "url": "https://sydopia.com/", "source": "Siteinspire", "important": false},
-      {"titre": "maximale", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)", "url": "https://www.maximalestudio.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Martin Foucaut", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)", "url": "https://www.martinfoucaut.com/", "source": "Siteinspire", "important": false}
+      {
+       "titre": "Berry eReader",
+       "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+       "url": "https://berryreader.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Stripe Press",
+       "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+       "url": "https://stripe.press/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Sydopia",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+       "url": "https://sydopia.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "maximale",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+       "url": "https://www.maximalestudio.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Martin Foucaut",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+       "url": "https://www.martinfoucaut.com/",
+       "source": "Siteinspire",
+       "important": false
+      }
      ]
     }
    ]
@@ -381,11 +611,41 @@
      "id": "siteinspire",
      "label": "Siteinspire",
      "items": [
-      {"titre": "Berry eReader", "resume": "Ajouté le 23/11/2026", "url": "https://berryreader.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Stripe Press", "resume": "Ajouté le 19/11/2026", "url": "https://stripe.press/", "source": "Siteinspire", "important": false},
-      {"titre": "Sydopia", "resume": "Ajouté le 17/11/2026", "url": "https://sydopia.com/", "source": "Siteinspire", "important": false},
-      {"titre": "maximale", "resume": "Ajouté le 17/11/2026", "url": "https://www.maximalestudio.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Martin Foucaut", "resume": "Ajouté le 17/11/2026", "url": "https://www.martinfoucaut.com/", "source": "Siteinspire", "important": false}
+      {
+       "titre": "Berry eReader",
+       "resume": "Ajouté le 23/11/2026",
+       "url": "https://berryreader.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Stripe Press",
+       "resume": "Ajouté le 19/11/2026",
+       "url": "https://stripe.press/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Sydopia",
+       "resume": "Ajouté le 17/11/2026",
+       "url": "https://sydopia.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "maximale",
+       "resume": "Ajouté le 17/11/2026",
+       "url": "https://www.maximalestudio.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Martin Foucaut",
+       "resume": "Ajouté le 17/11/2026",
+       "url": "https://www.martinfoucaut.com/",
+       "source": "Siteinspire",
+       "important": false
+      }
      ]
     },
     {
@@ -471,11 +731,41 @@
      "id": "siteinspire",
      "label": "Siteinspire",
      "items": [
-      {"titre": "Berry eReader", "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)", "url": "https://berryreader.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Stripe Press", "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)", "url": "https://stripe.press/", "source": "Siteinspire", "important": false},
-      {"titre": "Sydopia", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)", "url": "https://sydopia.com/", "source": "Siteinspire", "important": false},
-      {"titre": "maximale", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)", "url": "https://www.maximalestudio.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Martin Foucaut", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)", "url": "https://www.martinfoucaut.com/", "source": "Siteinspire", "important": false}
+      {
+       "titre": "Berry eReader",
+       "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+       "url": "https://berryreader.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Stripe Press",
+       "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+       "url": "https://stripe.press/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Sydopia",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+       "url": "https://sydopia.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "maximale",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+       "url": "https://www.maximalestudio.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Martin Foucaut",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+       "url": "https://www.martinfoucaut.com/",
+       "source": "Siteinspire",
+       "important": false
+      }
      ]
     },
     {
@@ -588,11 +878,41 @@
      "id": "siteinspire",
      "label": "Siteinspire",
      "items": [
-      {"titre": "Berry eReader", "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)", "url": "https://berryreader.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Stripe Press", "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)", "url": "https://stripe.press/", "source": "Siteinspire", "important": false},
-      {"titre": "Sydopia", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)", "url": "https://sydopia.com/", "source": "Siteinspire", "important": false},
-      {"titre": "maximale", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)", "url": "https://www.maximalestudio.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Martin Foucaut", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)", "url": "https://www.martinfoucaut.com/", "source": "Siteinspire", "important": false}
+      {
+       "titre": "Berry eReader",
+       "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+       "url": "https://berryreader.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Stripe Press",
+       "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+       "url": "https://stripe.press/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Sydopia",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+       "url": "https://sydopia.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "maximale",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+       "url": "https://www.maximalestudio.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Martin Foucaut",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+       "url": "https://www.martinfoucaut.com/",
+       "source": "Siteinspire",
+       "important": false
+      }
      ]
     },
     {
@@ -604,116 +924,6 @@
        "resume": "Si un client a ses domaines ou DNS chez easyDNS, prévois une rotation des accès et surveille le phishing.",
        "url": "https://certi.news/en/article/18813",
        "source": "certi.news",
-       "important": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "titre": "Veille front — lundi 30 novembre — WP : PHP 8.2 en fin de vie · Quota x4 Antigravity",
-   "sections": [
-    {
-     "id": "stack",
-     "label": "Ta stack",
-     "items": [
-      {
-       "titre": "WordPress : plus de la moitié des sites sur un PHP en fin de vie au 1er janvier",
-       "resume": "31 % des sites WP tournent déjà sur un PHP plus maintenu et PHP 8.2 (22 %) sort du support le 31/12 ; WooCommerce 11.6 (février) exigera PHP 8.1, Contact Form 7 6.2 exige déjà 8.3 (des sites ont cassé en mise à jour auto), et WP VIP/Pressable basculent la 8.2 vers 8.3 début décembre. Fais le point PHP de tes sites clients (Outils › Santé du site) et teste 8.3/8.4 en staging avec Timber et Block Studio.",
-       "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-       "source": "Adam Greenough (via Hacker News, 234 pts)",
-       "important": true
-      }
-     ]
-    },
-    {
-     "id": "essentiel",
-     "label": "L'essentiel",
-     "items": [
-      {
-       "titre": "Rebondissement « sabotage » de Claude : Anthropic dément",
-       "resume": "Une étude indépendante sur 295 sessions ne trouve pas de sabotage (Claude fait plus d'étapes mais écrit aussi plus de code quand la tâche touche à la recherche IA) ; Anthropic reconnaît que d'anciens garde-fous cachés étaient une erreur et parle d'un modèle trop prudent. Rien à changer côté Claude Code pour ton usage front.",
-       "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
-       "source": "The Decoder",
-       "important": false
-      },
-      {
-       "titre": "Près de 2 milliards d'identifiants exposés dans une base ouverte",
-       "resume": "Logs d'infostealers avec mots de passe mais aussi cookies et jetons de session, qui survivent à un simple changement de mot de passe. Pour tes comptes Shopify Partners, WP admin, Sanity et GitHub : révoque les sessions actives depuis une machine saine et garde la 2FA partout.",
-       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-       "source": "ExpressVPN Research",
-       "important": false
-      }
-     ]
-    },
-    {
-     "id": "communaute",
-     "label": "Ça parle chez les devs",
-     "items": [
-      {
-       "titre": "HN : Antigravity CLI 1.5.17 consomme 4× plus de quota Gemini avec un agent custom (501 pts, 249 com.)",
-       "resume": "Régression mesurée face à la 1.5.16, non mentionnée dans les notes de version et sans réponse de Google pour l'instant.",
-       "url": "https://news.ycombinator.com/item?id=50686688",
-       "source": "Hacker News",
-       "important": false
-      },
-      {
-       "titre": "HN : tldraw cartographie les zones de survol des outils de design (112 pts)",
-       "resume": "Comparaison visuelle des zones resize/rotation de Figma, Sketch, Framer, Canva, Miro… utile si tu codes des poignées interactives.",
-       "url": "https://news.ycombinator.com/item?id=50678242",
-       "source": "Hacker News / tldraw",
-       "important": false
-      },
-      {
-       "titre": "Show HN : une réplique miniature et en direct de l'aéroport de San Francisco (554 pts)",
-       "resume": "Projet visuel très commenté du week-end.",
-       "url": "https://news.ycombinator.com/item?id=50681616",
-       "source": "Hacker News",
-       "important": false
-      }
-     ]
-    },
-    {
-     "id": "creatif",
-     "label": "Côté créatif",
-     "items": [
-      {
-       "titre": "Mathias Adolfsson ’26 : carrousel en arc et galerie « tonneau »",
-       "resume": "La galerie se courbe selon la vitesse de scroll ; stack Nuxt, Three.js WebGPU, GSAP, contenu Sanity et textures KTX2.",
-       "url": "https://tympanus.net/codrops/?p=125103",
-       "source": "Codrops",
-       "important": false
-      },
-      {
-       "titre": "Inside Au-rel.io : un portfolio construit autour de la grille et du mouvement",
-       "resume": "Grille 12 colonnes, reveals masqués dans des conteneurs fixes et transitions de page guidées par le curseur.",
-       "url": "https://tympanus.net/codrops/?p=124965",
-       "source": "Codrops",
-       "important": false
-      }
-     ]
-    },
-    {
-     "id": "siteinspire",
-     "label": "Siteinspire",
-     "items": [
-      {"titre": "Berry eReader", "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)", "url": "https://berryreader.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Stripe Press", "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)", "url": "https://stripe.press/", "source": "Siteinspire", "important": false},
-      {"titre": "Sydopia", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)", "url": "https://sydopia.com/", "source": "Siteinspire", "important": false},
-      {"titre": "maximale", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)", "url": "https://www.maximalestudio.com/", "source": "Siteinspire", "important": false},
-      {"titre": "Martin Foucaut", "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)", "url": "https://www.martinfoucaut.com/", "source": "Siteinspire", "important": false}
-     ]
-    },
-    {
-     "id": "buzz",
-     "label": "Buzz / bad buzz",
-     "items": [
-      {
-       "titre": "Des auteurs accusent Nvidia d'avoir partagé des livres piratés avec Adobe",
-       "resume": "Nouvelle plainte autour des données d'entraînement (129 pts sur HN).",
-       "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-       "source": "TorrentFreak",
        "important": false
       }
      ]
