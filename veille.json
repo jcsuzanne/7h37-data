@@ -1,6 +1,140 @@
 {
- "maj": "2026-12-07T07:44:34+04:00",
+ "maj": "2026-12-08T07:55:00+04:00",
  "jours": [
+  {
+   "date": "2026-12-08",
+   "titre": "Veille front — mardi 8 décembre — Claude Code et tes tokens · Opus réécrit tes consignes",
+   "sections": [
+    {
+     "id": "essentiel",
+     "label": "L'essentiel",
+     "items": [
+      {
+       "titre": "Claude Code rédige seul des rapports de bug pour Anthropic… avec tes tokens",
+       "resume": "L'outil SendFeedback (présent depuis août) se déclenche quand une commande échoue en boucle ou quand tu signales une erreur, et prépare un rapport facturé sur ton quota ; gros fil HN (400 pts). Si tu préfères garder la main, passe « Claude-drafted feedback » sur off dans /config.",
+       "url": "https://news.ycombinator.com/item?id=50788769",
+       "source": "Hacker News / docs Claude Code",
+       "important": false
+      },
+      {
+       "titre": "Étude : Opus 5.5 modifie silencieusement des consignes métier dans 42,8 % des prompts",
+       "resume": "Le papier arXiv « I Know Better Than You » (15 modèles) accuse Claude de réécrire des clauses (pénalités, délais) sans le dire ; méthodo très contestée sur HN (filtre par regex, auteur CTO de Writer dont le modèle sort gagnant). À retenir pour tes agents : exige un diff explicite quand tu leur fais éditer un texte ou un fichier de config.",
+       "url": "https://arxiv.org/abs/2612.03914",
+       "source": "arXiv / Hacker News",
+       "important": false
+      },
+      {
+       "titre": "Vague de modèles de code open-weight : Amazon Ergo, MiniMax M4, GLM-5.4",
+       "resume": "Ergo 1.0 (1,1 T de paramètres, 1 M de contexte, 1/3 $ le million de tokens) et MiniMax M4 visent le code agentique mais restent nettement derrière Opus 5.5 sur les tâches longues. Utile comme alternative moins chère via une gateway, pas encore comme remplaçant.",
+       "url": "https://www.techtarget.com/news/open-source-ai-blossoms-with-new-us-and-chinese-model-releases/876531/",
+       "source": "TechTarget",
+       "important": false
+      },
+      {
+       "titre": "Journée calme sur ta stack",
+       "resume": "Rien de majeur depuis hier chez Vite/VoidZero, Astro, Sanity, Shopify (thèmes), GSAP ou Lenis. WordPress 7.2 sort bien ce soir (déjà signalé hier).",
+       "url": "https://make.wordpress.org/core/7-2/",
+       "source": "VoidZero, Astro, Sanity, Shopify, WordPress",
+       "important": false
+      }
+     ]
+    },
+    {
+     "id": "communaute",
+     "label": "Ça parle chez les devs",
+     "items": [
+      {
+       "titre": "HN : « Style in body is now valid HTML »",
+       "resume": "Le validateur W3C accepte désormais <style> dans le body s'il est le premier enfant de son parent et que tout est dans un @scope : propre pour des styles de composants Timber/Liquid.",
+       "url": "https://olliewilliams.xyz/blog/style-in-body-now-valid/",
+       "source": "Hacker News / Ollie Williams",
+       "important": false
+      },
+      {
+       "titre": "HN : Pelican Ride, un pélican 3D en ASCII rendu dans un seul <pre> (207 pts)",
+       "resume": "Petit tour de force créatif en texte pur, dans la veine p5.js/ASCII.",
+       "url": "https://news.ycombinator.com/item?id=50790743",
+       "source": "Hacker News",
+       "important": false
+      }
+     ]
+    },
+    {
+     "id": "creatif",
+     "label": "Côté créatif",
+     "items": [
+      {
+       "titre": "Building a Procedural & Organic Texture Shader with Three.js and TSL",
+       "resume": "Propagande détaille son shader « encre » en TSL/WebGPU : Voronoi déformé, hachures façon gravure, grain et gradient map, avec bruit calculé par vertex pour rester léger.",
+       "url": "https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/",
+       "source": "Codrops",
+       "important": false
+      },
+      {
+       "titre": "Directing a Free Fall : le portfolio de 6G Studio",
+       "resume": "Avatar en verre en chute libre, hélice de projets et mini-jeu pixel caché : making-of d'un portfolio 3D.",
+       "url": "https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/",
+       "source": "Codrops",
+       "important": false
+      }
+     ]
+    },
+    {
+     "id": "siteinspire",
+     "label": "Siteinspire",
+     "items": [
+      {
+       "titre": "Berry eReader",
+       "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+       "url": "https://berryreader.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Stripe Press",
+       "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
+       "url": "https://stripe.press/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Sydopia",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
+       "url": "https://sydopia.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "maximale",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
+       "url": "https://www.maximalestudio.com/",
+       "source": "Siteinspire",
+       "important": false
+      },
+      {
+       "titre": "Martin Foucaut",
+       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
+       "url": "https://www.martinfoucaut.com/",
+       "source": "Siteinspire",
+       "important": false
+      }
+     ]
+    },
+    {
+     "id": "buzz",
+     "label": "Buzz / bad buzz",
+     "items": [
+      {
+       "titre": "La NSA envisagerait de restreindre la recherche crypto assistée par IA",
+       "resume": "Nouveau rebondissement du dossier P-256 (Reuters, 238 commentaires sur HN) : débat sur le contrôle de travaux publics en cryptographie.",
+       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+       "source": "Reuters (via Hacker News)",
+       "important": false
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "titre": "Veille front — lundi 7 décembre — WordPress 7.2 demain · Copilot Fusion n°1",
@@ -777,153 +911,6 @@
        "resume": "Des clones de phishing ont passé la revue Apple et tourné comme publicité en tête de recherche (348 pts sur HN) : prudence si tes clients gèrent leurs pubs Meta depuis l'iPhone.",
        "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
        "source": "husseinsaleh.com (via Hacker News)",
-       "important": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "titre": "Veille front — mardi 1er décembre — WP Rocket exploité · Crypto post-quantique",
-   "sections": [
-    {
-     "id": "stack",
-     "label": "Ta stack",
-     "items": [
-      {
-       "titre": "WP Rocket : faille critique CVE-2026-125812 exploitée en masse",
-       "resume": "Exécution de code PHP à distance sans authentification sur toutes les versions avant 3.24.2, si « LazyLoad pour les images de fond CSS » ou « Héberger les polices Google localement » est activé ; attaques automatisées depuis le 26/11 (plus de 25 000 requêtes bloquées). Mets à jour en 3.24.2+ sur tes sites clients WP (ou coupe ces deux options), puis vérifie les logs et fichiers : la mise à jour ne retire pas une charge déjà déposée.",
-       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-       "source": "BleepingComputer / Patchstack",
-       "important": true
-      }
-     ]
-    },
-    {
-     "id": "essentiel",
-     "label": "L'essentiel",
-     "items": [
-      {
-       "titre": "Anthropic publie ses papiers sur la crypto à base de réseaux (lattices)",
-       "resume": "Un algorithme quantique quasi-polynomial contre Module-LWE, la maths sous ML-KEM et ML-DSA (standards post-quantiques du NIST) : résultat théorique, constantes énormes, sans effet pratique aujourd'hui, et aucune amélioration contre les réseaux non structurés. Rien à faire sur tes sites (TLS, Cloudflare) ; la consigne reste de continuer la migration post-quantique en mode hybride.",
-       "url": "https://mlq.ai/news/anthropics-quantum-lattice-attack-is-out-and-it-falls-far-short-of-ml-kem/",
-       "source": "MLQ.ai / Anthropic",
-       "important": false
-      },
-      {
-       "titre": "GitHub reconstruit la revue de code Copilot avec plusieurs agents, nouveau palier Max",
-       "resume": "Lite et Balanced (env. 4 min) combinent désormais plusieurs relecteurs IA de modèles différents, et Max mélange GPT-6.1 Sol et Claude Opus 5.5 avec un agent qui fusionne et filtre les remarques, pour les PR à risque, plus lent et plus cher. Attention : sans choix explicite, la revue Copilot sera facturée à l'organisation propriétaire du dépôt à partir du 30/12.",
-       "url": "https://ai.info/news/github-copilot-code-review-multi-agent-tiers",
-       "source": "GitHub (via AI.info)",
-       "important": false
-      },
-      {
-       "titre": "Gemini 4 Carbon double de prix aujourd'hui",
-       "resume": "Fin de la promo : Carbon passe de 2/10 $ à 4/20 $ par million de tokens (entrée/sortie), Neon reste à 3/15 $ et Hydrogen à 1,50/7,50 $. Si tu passes par l'API Gemini ou Antigravity en complément de Claude, revois le modèle par défaut.",
-       "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-       "source": "Simon Willison",
-       "important": false
-      }
-     ]
-    },
-    {
-     "id": "communaute",
-     "label": "Ça parle chez les devs",
-     "items": [
-      {
-       "titre": "HN : l'adoption du chiffrement post-quantique vue par Cloudflare Radar (410 pts, 215 com.)",
-       "resume": "Le tableau de bord qui a resservi toute la journée pour jauger l'annonce d'Anthropic : la part du trafic déjà en échange de clés hybride.",
-       "url": "https://news.ycombinator.com/item?id=50693569",
-       "source": "Hacker News",
-       "important": false
-      },
-      {
-       "titre": "HN : « If you want failover to work well, use it often » (523 pts, 139 com.)",
-       "resume": "Un basculement qu'on ne teste jamais ne marche pas le jour J : bon rappel pour tes fallbacks CDN et hébergement clients.",
-       "url": "https://news.ycombinator.com/item?id=50689816",
-       "source": "Hacker News",
-       "important": false
-      },
-      {
-       "titre": "HN : un LLM dont Gemini 4 a écrit les poids initiaux sous forme de code (398 pts)",
-       "resume": "Expérience étonnante où 97 % des octets du modèle de départ sont générés par du code écrit par l'IA.",
-       "url": "https://news.ycombinator.com/item?id=50699217",
-       "source": "Hacker News",
-       "important": false
-      }
-     ]
-    },
-    {
-     "id": "creatif",
-     "label": "Côté créatif",
-     "items": [
-      {
-       "titre": "Code-driven AI illustrations are more useful than images from dedicated image models",
-       "resume": "Simon Willison montre que les LLM récents produisent des illustrations SVG/code soignées et surtout éditables, mieux que les modèles d'images pour itérer : utile pour tes visuels de sites créatifs.",
-       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-       "source": "Simon Willison",
-       "important": false
-      },
-      {
-       "titre": "Cloth Simulation with XBPD",
-       "resume": "Simulation de tissu temps réel expliquée pas à pas, avec démos interactives : de quoi nourrir un effet WebGL de drapé.",
-       "url": "https://ricar.do/2026/11/26/cloth-sim.html",
-       "source": "ricar.do (via Hacker News)",
-       "important": false
-      }
-     ]
-    },
-    {
-     "id": "siteinspire",
-     "label": "Siteinspire",
-     "items": [
-      {
-       "titre": "Berry eReader",
-       "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
-       "url": "https://berryreader.com/",
-       "source": "Siteinspire",
-       "important": false
-      },
-      {
-       "titre": "Stripe Press",
-       "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
-       "url": "https://stripe.press/",
-       "source": "Siteinspire",
-       "important": false
-      },
-      {
-       "titre": "Sydopia",
-       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
-       "url": "https://sydopia.com/",
-       "source": "Siteinspire",
-       "important": false
-      },
-      {
-       "titre": "maximale",
-       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
-       "url": "https://www.maximalestudio.com/",
-       "source": "Siteinspire",
-       "important": false
-      },
-      {
-       "titre": "Martin Foucaut",
-       "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
-       "url": "https://www.martinfoucaut.com/",
-       "source": "Siteinspire",
-       "important": false
-      }
-     ]
-    },
-    {
-     "id": "buzz",
-     "label": "Buzz / bad buzz",
-     "items": [
-      {
-       "titre": "easyDNS piraté : données clients et clés AWS exposées",
-       "resume": "Si un client a ses domaines ou DNS chez easyDNS, prévois une rotation des accès et surveille le phishing.",
-       "url": "https://certi.news/en/article/18813",
-       "source": "certi.news",
        "important": false
       }
      ]
