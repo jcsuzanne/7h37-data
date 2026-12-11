@@ -1,6 +1,146 @@
 {
-  "maj": "2026-12-10T08:05:00+04:00",
+  "maj": "2026-12-11T07:55:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-11",
+      "titre": "Veille front — vendredi 11 décembre — Sanity Studio v7 · GitLab piège les agents",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "Sanity Studio v7 est sorti (8 décembre) : version majeure",
+              "resume": "Studio plus léger (login prêt ~32 % plus vite), schémas et API de contenu inchangés, mais il faut Node 22.21+, React/React DOM 19.3.1+ et styled-components 6.7+. Retirés : Vision classique, Scheduled Publishing legacy (plugin à part), alias desk tool, _document.js ; un codemod existe (npx sanity@latest codemod studio-v7). Pour ton projet Astro + Sanity : rien ne bouge côté front, et un Studio en auto-update reste en v6 tant que tu ne relances pas npx sanity deploy, donc migre quand tu veux, après avoir vérifié tes plugins sur are-we-v7-yet.",
+              "url": "https://www.sanity.io/docs/changelog/studio-Ni4yOC4w",
+              "source": "Sanity Changelog",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "CSS Wrapped 2026 : Chrome liste 33 nouveautés CSS/HTML de l'année",
+              "resume": "Le récap annuel (publié le 8/12) regroupe composants UI natifs, interactions (invokers, transitions, scroll-driven), typo et nouvelles API, avec démos. Bon support pour faire le tri de ce que tu peux remplacer côté GSAP/JS dans tes prochains thèmes.",
+              "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+              "source": "Chrome for Developers",
+              "important": false
+            },
+            {
+              "titre": "Anthropic : supprime tes vieilles consignes, elles freinent les nouveaux modèles",
+              "resume": "Billet du blog dev d'Anthropic relayé le 10/12 : les rituels « vérifie ton travail », les relectures à chaque étape et les MUST/IMPORTANT en majuscules desservent les modèles récents ; Claude Code a retiré plus de 80 % de son prompt système sans perte mesurée. Bon moment pour élaguer tes CLAUDE.md et skills projet.",
+              "url": "https://artificiallyintimidating.com/p/ai-brief-december-10-2026",
+              "source": "AI Brief / blog Claude",
+              "important": false
+            },
+            {
+              "titre": "Calme côté Vite, Astro, Shopify et WordPress",
+              "resume": "Rien de majeur depuis hier : Vite reste sur la ligne 8.4, Astro enchaîne les patchs 7.4.x, pas d'annonce thèmes Shopify ni GSAP/Lenis/p5.js. Pas de nouvel article Ben's Bites.",
+              "url": "https://voidzero.dev/",
+              "source": "VoidZero, Astro, Shopify",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : Qwen-SVG, un modèle qui génère image, animation, texte et son en pur SVG (657 pts)",
+              "resume": "Alibaba montre des scènes animées (keyframes CSS, animateTransform) et même de l'audio décodé en JS, le tout dans un seul fichier SVG éditable : intéressant pour tes animations vectorielles.",
+              "url": "https://news.ycombinator.com/item?id=50837516",
+              "source": "Hacker News / QwenLM",
+              "important": false
+            },
+            {
+              "titre": "HN : Cloudflare forcé de retirer son résolveur 1.1.1.1 de Belgique (1 102 pts, 666 com.)",
+              "resume": "Gros débat sur le blocage DNS imposé par la justice ; ne touche pas tes sites derrière Cloudflare, seulement le résolveur public.",
+              "url": "https://news.ycombinator.com/item?id=50836021",
+              "source": "Hacker News / Cloudflare",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Codrops lance Discover, un annuaire d'outils et d'expériences du web créatif",
+              "resume": "Successeur de la Collective : outils, librairies WebGL, typos, templates triés à la main, classés par thème (WebGL & 3D, Animation & Motion…), avec newsletter hebdo.",
+              "url": "https://tympanus.net/codrops/2026/12/10/introducing-discover/",
+              "source": "Codrops",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "B.Y.O.B.",
+              "resume": "Catégorie non indiquée — 09/12/2026 (fiche : https://www.siteinspire.com/website/13696-byob)",
+              "url": "https://byobmag.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Fellowship",
+              "resume": "Catégorie non indiquée — 09/12/2026 (fiche : https://www.siteinspire.com/website/13691-fellowship)",
+              "url": "https://fellowship.tv/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Hot Lunch",
+              "resume": "Catégorie non indiquée — 09/12/2026 (fiche : https://www.siteinspire.com/website/13689-hot-lunch)",
+              "url": "https://hotlunch.co/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "OffBall 25",
+              "resume": "Catégorie non indiquée — 09/12/2026 (fiche : https://www.siteinspire.com/website/13690-offball-25)",
+              "url": "https://2026.offball.news/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Berry eReader",
+              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
+              "url": "https://berryreader.com/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "GitLab 19.2+ cache des instructions pour agents IA dans chaque page d'issue",
+              "resume": "Un bloc invisible (display:none) dit aux agents de lire README/AGENTS.md et d'utiliser glab, avec un lien non figé vers gitlab.com, sans option pour le couper ; si tu pointes un agent vers une issue GitLab, traite la page comme une entrée non fiable.",
+              "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+              "source": "DeraPage (402 pts sur HN)",
+              "important": false
+            },
+            {
+              "titre": "GitHub Sponsors a gardé les dons ponctuels comme « frais » (2 911 pts sur HN)",
+              "resume": "OpenFreeMap montre que les dons one-time étaient comptés en frais GitHub et seuls les 6 % reversés, depuis 2024 ; si tu reçois des dons via Sponsors, compare ton flux d'activité à l'export CSV.",
+              "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+              "source": "hyperknot",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "titre": "Veille front — jeudi 10 décembre — 8 plugins WP piégés · Shopify CLI breaking",
@@ -844,127 +984,6 @@
               "resume": "Article sur la sécurité d'Anthropic qui pointe des techniques de contournement anciennes toujours efficaces (233 pts sur HN).",
               "url": "https://spectrum.ieee.org/anthropic-ipo-security",
               "source": "IEEE Spectrum (via Hacker News)",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "titre": "Veille front — vendredi 4 décembre — Cloudflare post-quantique en 2027 · WP en Rust",
-      "sections": [
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Cloudflare avance à 2027 son passage complet au post-quantique",
-              "resume": "Suite à l'alerte NSA/CISA d'hier, Cloudflare ramène son échéance de 2029 à 2027 (certificats post-quantiques MTC gratuits début 2027) et huit géants, dont Anthropic, Apple, Google et OpenAI, signent une déclaration commune. Pour tes sites derrière Cloudflare, le lien visiteur-Cloudflare est déjà post-quantique ; pour une origine pas prête (ex. OVH), Cloudflare Tunnel couvre la liaison.",
-              "url": "https://blog.cloudflare.com/project-quantum-leap/",
-              "source": "Cloudflare Blog",
-              "important": false
-            },
-            {
-              "titre": "Journée calme sur ta stack",
-              "resume": "Rien de majeur depuis hier chez Vite/VoidZero, Astro, Sanity, Shopify (thèmes), WordPress core, GSAP ou Lenis.",
-              "url": "https://astro.build/blog/",
-              "source": "Astro, VoidZero, Sanity, Shopify",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « What to Make of the NSA Advisory » (1 039 pts)",
-              "resume": "Filippo Valsorda livre la lecture la plus claire de l'alerte crypto et de ce qu'elle change concrètement.",
-              "url": "https://news.ycombinator.com/item?id=50734452",
-              "source": "Hacker News / filippo.io",
-              "important": false
-            },
-            {
-              "titre": "Show HN : HyScribe, un remplaçant de WordPress écrit en Rust (50 pts)",
-              "resume": "Promesse de compatibilité « drop-in » ; les commentaires restent sceptiques sur l'écosystème de plugins.",
-              "url": "https://news.ycombinator.com/item?id=50744619",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "HN : Steve Yegge et sa « factory » d'agents enfin rodée (273 pts, 340 com.)",
-              "resume": "Retour d'expérience sur un an d'orchestration d'agents de code, débat animé sur la productivité réelle.",
-              "url": "https://news.ycombinator.com/item?id=50736864",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Staggering Scroll-Driven Animations",
-              "resume": "Lee Meyer décale des animations pilotées par le scroll en pur CSS avec animation-range-start, sans JS.",
-              "url": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
-              "source": "CSS-Tricks",
-              "important": false
-            },
-            {
-              "titre": "Designing Layouts With Personality",
-              "resume": "Andy Clarke sort de la grille 12 colonnes pour des mises en page mémorables.",
-              "url": "https://css-tricks.com/beyond-12-columns/",
-              "source": "CSS-Tricks",
-              "important": false
-            },
-            {
-              "titre": "HTMHell Advent Calendar, jour 1 : en-GB vs en_GB",
-              "resume": "Pourquoi og:locale utilise un underscore alors que lang attend un tiret : utile pour tes sites multilingues.",
-              "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-              "source": "HTMHell",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Berry eReader",
-              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
-              "url": "https://berryreader.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Stripe Press",
-              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
-              "url": "https://stripe.press/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Sydopia",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
-              "url": "https://sydopia.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "maximale",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
-              "url": "https://www.maximalestudio.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Martin Foucaut",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
-              "url": "https://www.martinfoucaut.com/",
-              "source": "Siteinspire",
               "important": false
             }
           ]
