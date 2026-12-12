@@ -1,6 +1,146 @@
 {
-  "maj": "2026-12-11T07:55:00+04:00",
+  "maj": "2026-12-12T07:40:17+04:00",
   "jours": [
+    {
+      "date": "2026-12-12",
+      "titre": "Veille front — samedi 12 décembre — GPT-6.3 Astra · WP 7.2 : breaking changes dev",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "WordPress 7.2 : le Dev Blog détaille ce qui casse côté thèmes et blocs",
+              "resume": "Récap du 11/12 : Interactivity API durcie (IDs de directives à trois tirets obligatoires, sinon data-wp-watch/init/run sont ignorés ; la négation ! n'appelle plus une fonction ; data-wp-ignore supprimé), révisions REST qui ne renvoient plus que les metas déclarées pour les révisions, et paquets @wordpress/* embarqués à mettre à jour puis rebuilder. Autres pièges : WP_DEBUG passe à true par défaut en environnement local et un simple fichier .git coupe les mises à jour auto ; à vérifier sur tes blocs Block Studio / Timber avant de laisser filer la 7.2 chez tes clients.",
+              "url": "https://developer.wordpress.org/news/2026/12/whats-new-for-developers-december-2026/",
+              "source": "WordPress Developer Blog",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "OpenAI sort GPT-6.3 Astra, avec un « persistent mode » dans Codex",
+              "resume": "Nouveau modèle phare (11/12), disponible dans ChatGPT, Codex et l'API au même tarif que la 6.2 (8 $ / 40 $ le million de tokens) ; OpenAI le donne devant Claude Fable 5.2 sur Terminal-Bench 4.1 pour bien moins cher par tâche, et ses relecteurs ont préféré ses sites générés à ceux de la 6.2 dans près de 4 cas sur 5. Le persistent mode laisse l'agent travailler des heures sur une seule demande : à comparer avec Claude Code sur une vraie tâche front avant de conclure, ce sont des benchmarks maison.",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "source": "OpenAI",
+              "important": true
+            },
+            {
+              "titre": "Firefox 162 rend Baseline les View Transitions entre pages",
+              "resume": "Avec cette version, les transitions de vue cross-document et background-clip: border-area deviennent Baseline. Concrètement, tu peux animer les changements de page de tes sites WordPress ou Shopify multi-pages en CSS, sans passer par un routeur JS ou Barba.",
+              "url": "https://css-tricks.com/byte-213/",
+              "source": "CSS-Tricks / MDN",
+              "important": false
+            },
+            {
+              "titre": "Crush, l'agent de code en terminal de Charm, passe en 1.0",
+              "resume": "Outil open source multi-fournisseurs qui peut désormais piloter un vrai terminal interactif et te rendre la main pour un mot de passe ou un commit, avec une compaction de contexte qui garde la fin de session mot pour mot. Une alternative à tester si tu veux un agent CLI non lié à un seul modèle.",
+              "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+              "source": "GitHub / Charm",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : « Dario Amodei wants to destroy open LLMs through the TRACE Act? » (1 602 pts, 779 com.)",
+              "resume": "Un billet accuse le patron d'Anthropic de soutenir un projet de loi défavorable aux modèles open-weight ; le fil le plus commenté du jour, avec des avis très partagés sur la régulation de l'IA.",
+              "url": "https://news.ycombinator.com/item?id=50852005",
+              "source": "Hacker News / impidev",
+              "important": false
+            },
+            {
+              "titre": "HN : OpenFace, une archive permanente des modèles d'IA open source (766 pts)",
+              "resume": "Projet qui veut conserver durablement les poids des modèles ouverts au cas où ils disparaîtraient des plateformes d'origine.",
+              "url": "https://news.ycombinator.com/item?id=50850418",
+              "source": "Hacker News / openface.co",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Derek Henry : relier le physique et le numérique par le design",
+              "resume": "Spotlight Codrops du 11/12 sur le parcours et les projets d'un designer basé à Amsterdam.",
+              "url": "https://tympanus.net/codrops/2026/12/11/derek-henry/",
+              "source": "Codrops",
+              "important": false
+            },
+            {
+              "titre": "7 CSS Features For Concise Code",
+              "resume": "Preethi passe en revue des règles CSS modernes qui raccourcissent les feuilles de style en 2026 : bon pense-bête pour ton starter Shopify.",
+              "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+              "source": "CSS-Tricks",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Mercati Culturali Pordenone",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
+              "url": "https://mercaticulturalipordenone.it/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Eunjeong Yoo",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
+              "url": "https://eunjeongyoo.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Bard Architecture",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
+              "url": "https://arch.bard.edu/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Dylan Blaty",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13699-dylan-blaty)",
+              "url": "https://dylanblaty.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Dazed 100 MENA",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13692-dazed-100-mena)",
+              "url": "https://dazed100.dazed.me/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Brèche HashiCorp : silence radio depuis près de 48 h (325 pts sur HN)",
+              "resume": "Suite de l'incident d'hier : aucune mise à jour publique, et une rumeur non confirmée évoque une consigne de silence venue d'IBM ; les utilisateurs de Terraform s'inquiètent d'un risque supply chain sur les modules.",
+              "url": "https://news.ycombinator.com/item?id=50852885",
+              "source": "Hacker News / Gergely Orosz",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "titre": "Veille front — vendredi 11 décembre — Sanity Studio v7 · GitLab piège les agents",
@@ -837,153 +977,6 @@
               "resume": "Des apps bancaires et de services publics refusent GrapheneOS & co. via l'attestation Google ; débat sur l'anticoncurrence.",
               "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
               "source": "Consumer Rights Wiki (via Hacker News)",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "titre": "Veille front — samedi 5 décembre — Chrome lâche les CA P-256 · P-256 « cassé » ?",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "Chrome ne fera plus confiance aux CA ECDSA P-256 à partir du 15 mars 2027",
-              "resume": "Annoncé le 3/12 : tout site dont la chaîne de certificats passe par une autorité de certification à clé P-256 affichera une page d'alerte plein écran dans Chrome après le 15 mars 2027. Vérifie la chaîne TLS de tes sites clients (OVH, Cloudflare, Shopify, WordPress) et vois avec l'hébergeur ou la CA pour un certificat de remplacement ; Google conseille aussi l'échange de clés hybride X25519MLKEM768 côté serveur.",
-              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-              "source": "Google Chrome Security",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Crypto : Schneier relaie que P-256 serait « cassé », le NIST se dit confiant dans le post-quantique",
-              "resume": "Rebondissement de l'alerte NSA : une source fiable de Bruce Schneier affirme que la courbe P-256 est affaiblie (au sens cryptographique, pas forcément exploitable aujourd'hui), ce que l'annonce de Chrome semble confirmer ; le NIST maintient la confiance dans ses standards post-quantiques et prépare un calendrier de dépréciation plus serré. Rien à coder pour toi, mais un bon argument de maintenance à présenter à tes clients.",
-              "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-              "source": "Schneier on Security",
-              "important": false
-            },
-            {
-              "titre": "Journée calme sur le reste de ta stack",
-              "resume": "Rien de majeur repéré depuis hier chez Vite/VoidZero, Astro (dernier billet : récap de novembre), Sanity, Shopify (thèmes), WordPress core, GSAP ou Lenis.",
-              "url": "https://astro.build/blog/whats-new-november-2026/",
-              "source": "Astro, VoidZero, Shopify, WordPress",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « Did AI rediscover a cryptographic attack NSA had known since 2015? » (651 pts, 463 com.)",
-              "resume": "Le fil le plus commenté du jour : l'IA aurait-elle retrouvé une attaque sur les courbes 256 bits que la NSA connaissait déjà ?",
-              "url": "https://news.ycombinator.com/item?id=50762585",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "HN : « Intellectual Debt After Generative AI » (428 pts, 315 com.)",
-              "resume": "Essai sur la « dette intellectuelle » : ce qu'on perd quand on délègue la compréhension du code à l'IA.",
-              "url": "https://news.ycombinator.com/item?id=50757517",
-              "source": "Hacker News / Noema",
-              "important": false
-            },
-            {
-              "titre": "HN : « The spectrum between coding and vibe coding » (106 pts)",
-              "resume": "Un dev situe ses usages de l'IA entre code écrit à la main et vibe coding total, et explique où placer le curseur selon le projet.",
-              "url": "https://news.ycombinator.com/item?id=50763084",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "CSS timeline-scope : un seul scroll pour piloter plusieurs carrousels",
-              "resume": "Preethi partage une scroll timeline avec des éléments hors de la descendance via timeline-scope : de quoi synchroniser plusieurs sliders sans JS.",
-              "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
-              "source": "CSS-Tricks",
-              "important": false
-            },
-            {
-              "titre": "Expanded Font Fallbacks",
-              "resume": "Geoff Graham revient sur les polices de repli en passant une police de titres en fichier variable : utile pour limiter les sauts de mise en page sur tes sites typographiques.",
-              "url": "https://css-tricks.com/expanded-font-fallbacks/",
-              "source": "CSS-Tricks",
-              "important": false
-            },
-            {
-              "titre": "Une checklist personnelle de tests multi-navigateurs",
-              "resume": "Quoi tester, comment l'automatiser, et les leçons tirées de l'exécuter à chaque mise en production.",
-              "url": "https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-              "source": "Smashing Magazine",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Berry eReader",
-              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
-              "url": "https://berryreader.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Stripe Press",
-              "resume": "Catégorie non indiquée — 19/11/2026 (fiche : https://www.siteinspire.com/website/10454-stripe-press)",
-              "url": "https://stripe.press/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Sydopia",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13686-sydopia)",
-              "url": "https://sydopia.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "maximale",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13687-maximale)",
-              "url": "https://www.maximalestudio.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Martin Foucaut",
-              "resume": "Catégorie non indiquée — 17/11/2026 (fiche : https://www.siteinspire.com/website/13685-martin-foucaut)",
-              "url": "https://www.martinfoucaut.com/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "IEEE Spectrum : Claude tombe encore dans de vieux jailbreaks",
-              "resume": "Article sur la sécurité d'Anthropic qui pointe des techniques de contournement anciennes toujours efficaces (233 pts sur HN).",
-              "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-              "source": "IEEE Spectrum (via Hacker News)",
               "important": false
             }
           ]
