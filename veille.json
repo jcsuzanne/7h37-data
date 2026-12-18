@@ -1,6 +1,167 @@
 {
-  "maj": "2026-12-17T07:45:25+04:00",
+  "maj": "2026-12-18T07:55:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-18",
+      "titre": "Veille front — vendredi 18 décembre — Faille critique PHP · Safari 27.3 massif",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "PHP : faille critique d'injection de commande (CVE-2026-128988, CVSS 9.2)",
+              "resume": "Publiée le 17/12, corrigée dans PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 et 8.6.1 : l'échappement shell de escapeshellcmd() et du 5e argument de mail() peut être contourné avec une locale multi-octets (GBK, Big5, Shift_JIS…). WordPress envoie ses mails via PHPMailer, qui peut passer l'expéditeur par ce 5e argument : vérifie que tes hébergeurs (OVH & co) passent les versions corrigées sur tes sites WP.",
+              "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+              "source": "PHP / GitHub Security Advisory",
+              "important": true
+            },
+            {
+              "titre": "Shopify : les IDs ne seront plus croissants à partir du 18 janvier 2027",
+              "resume": "Action requise annoncée le 15/12 : ne plus comparer des IDs pour trouver le plus récent ni s'en servir comme point de reprise de synchro (utiliser created_at) ; en API 2027-04, les IDs REST et webhooks JSON deviennent des chaînes. Rien côté thèmes a priori, mais à vérifier dans les apps custom et scripts de synchro de tes clients.",
+              "url": "https://shopify.dev/changelog/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order",
+              "source": "Shopify Developer Changelog",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Safari 27.3 : 87 nouveautés, passées sous le radar",
+              "resume": "Sortie le 14/12 avec corner-shape (squircles, biseaux animables), @function, if(), attr() typé partout, random-item(), Temporal, popover=hint, closedby sur dialog, interactive-widget pour le clavier mobile et des animations threadées sans changer de code. De quoi alléger du JS/GSAP sur tes sites créatifs, avec un repli pour Chrome/Firefox.",
+              "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+              "source": "WebKit",
+              "important": false
+            },
+            {
+              "titre": "OpenCode 2.6 quitte Electron pour Rust",
+              "resume": "L'agent de code open source annonce le 17/12 une app jusqu'à 100× plus rapide (~40 Mo de RAM), des sous-agents sur deux niveaux et une compaction de contexte alignée sur celle d'Anthropic pour Claude. Alternative multi-modèles à garder à l'œil face à Claude Code.",
+              "url": "https://opencode.ai/changelog/v2.6.0",
+              "source": "OpenCode (222 pts sur HN)",
+              "important": false
+            },
+            {
+              "titre": "Calme côté Vite, Astro, Sanity, GSAP, Lenis et p5.js",
+              "resume": "Pas de version majeure ni d'annonce importante depuis hier dans ces écosystèmes.",
+              "url": "https://astro.build/blog/",
+              "source": "VoidZero, Astro, Sanity",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : les garde-fous d'Opus 5.5 se déclenchent sur une question de GPU Huawei (515 pts, 242 com.)",
+              "resume": "Un utilisateur voit sa question sur des GPU Huawei pour modèles locaux bloquée par les filtres « frontier AI » ; débat sur les faux positifs.",
+              "url": "https://news.ycombinator.com/item?id=50933107",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "HN : « AI undermines decades of research on effective problem solving » (583 pts, 249 com.)",
+              "resume": "Billet fast.ai sur ce que la délégation à l'IA fait à notre façon de résoudre les problèmes.",
+              "url": "https://news.ycombinator.com/item?id=50921804",
+              "source": "Hacker News / fast.ai",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Mittel Grotesk : dessiner une variable font avec un agent IA",
+              "resume": "Federico Valla (Codrops, 17/12) part des lettres d'une plaque émaillée pour concevoir une grotesque variable avec un agent.",
+              "url": "https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/",
+              "source": "Codrops",
+              "important": false
+            },
+            {
+              "titre": "Remixable Scrollytelling With Animation Timelines",
+              "resume": "Lee Meyer (16/12) construit un scrollytelling en pur CSS avec les animation timelines.",
+              "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+              "source": "CSS-Tricks",
+              "important": false
+            },
+            {
+              "titre": "New on the Creative Web #1",
+              "resume": "Premier récap Discover (17/12) : jeux navigateur, références design et texte qui prend feu.",
+              "url": "https://tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/",
+              "source": "Codrops",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Alma Cecilia Suarez",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
+              "url": "https://almaceciliasuarez.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Lost Memories",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
+              "url": "https://lostmemories.space/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Mercati Culturali Pordenone",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
+              "url": "https://mercaticulturalipordenone.it/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Eunjeong Yoo",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
+              "url": "https://eunjeongyoo.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Bard Architecture",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
+              "url": "https://arch.bard.edu/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Redis piraté via des tokens GitHub (410 pts sur HN)",
+              "resume": "Workflows malveillants dans 9 dépôts publics, 26 sauvegardes de bases clientes lues, clé de signature APT remplacée : si tu installes Redis depuis packages.redis.io, configure la nouvelle clé.",
+              "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+              "source": "Redis",
+              "important": false
+            },
+            {
+              "titre": "Élévation de privilèges Linux sur tous les noyaux depuis la 4.20 (569 pts sur HN)",
+              "resume": "À surveiller pour les VPS de tes clients : applique les mises à jour noyau dès qu'elles sortent.",
+              "url": "https://news.ycombinator.com/item?id=50928210",
+              "source": "Hacker News / oss-security",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "titre": "Veille front — jeudi 17 décembre — Attaques IA et dette tech · Cursor héberge tes apps",
@@ -246,7 +407,7 @@
           "label": "Buzz / bad buzz",
           "items": [
             {
-              "titre": "Un chercheur publie une faille zero-day iOS faute de réponse d'Apple (1 262 pts sur HN)",
+              "titre": "Un chercheur publie une faille zéro-day iOS faute de réponse d'Apple (1 262 pts sur HN)",
               "resume": "Le code est sur GitHub sans correctif disponible : à surveiller si tu testes tes sites sur iPhone, et mets à jour dès qu'Apple patche.",
               "url": "https://news.ycombinator.com/item?id=50906571",
               "source": "Hacker News / GitHub",
@@ -806,146 +967,6 @@
               "resume": "Suite de l'incident d'hier : aucune mise à jour publique, et une rumeur non confirmée évoque une consigne de silence venue d'IBM ; les utilisateurs de Terraform s'inquiètent d'un risque supply chain sur les modules.",
               "url": "https://news.ycombinator.com/item?id=50852885",
               "source": "Hacker News / Gergely Orosz",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "titre": "Veille front — vendredi 11 décembre — Sanity Studio v7 · GitLab piège les agents",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "Sanity Studio v7 est sorti (8 décembre) : version majeure",
-              "resume": "Studio plus léger (login prêt ~32 % plus vite), schémas et API de contenu inchangés, mais il faut Node 22.21+, React/React DOM 19.3.1+ et styled-components 6.7+. Retirés : Vision classique, Scheduled Publishing legacy (plugin à part), alias desk tool, _document.js ; un codemod existe (npx sanity@latest codemod studio-v7). Pour ton projet Astro + Sanity : rien ne bouge côté front, et un Studio en auto-update reste en v6 tant que tu ne relances pas npx sanity deploy, donc migre quand tu veux, après avoir vérifié tes plugins sur are-we-v7-yet.",
-              "url": "https://www.sanity.io/docs/changelog/studio-Ni4yOC4w",
-              "source": "Sanity Changelog",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "CSS Wrapped 2026 : Chrome liste 33 nouveautés CSS/HTML de l'année",
-              "resume": "Le récap annuel (publié le 8/12) regroupe composants UI natifs, interactions (invokers, transitions, scroll-driven), typo et nouvelles API, avec démos. Bon support pour faire le tri de ce que tu peux remplacer côté GSAP/JS dans tes prochains thèmes.",
-              "url": "https://developer.chrome.com/blog/css-wrapped-2026",
-              "source": "Chrome for Developers",
-              "important": false
-            },
-            {
-              "titre": "Anthropic : supprime tes vieilles consignes, elles freinent les nouveaux modèles",
-              "resume": "Billet du blog dev d'Anthropic relayé le 10/12 : les rituels « vérifie ton travail », les relectures à chaque étape et les MUST/IMPORTANT en majuscules desservent les modèles récents ; Claude Code a retiré plus de 80 % de son prompt système sans perte mesurée. Bon moment pour élaguer tes CLAUDE.md et skills projet.",
-              "url": "https://artificiallyintimidating.com/p/ai-brief-december-10-2026",
-              "source": "AI Brief / blog Claude",
-              "important": false
-            },
-            {
-              "titre": "Calme côté Vite, Astro, Shopify et WordPress",
-              "resume": "Rien de majeur depuis hier : Vite reste sur la ligne 8.4, Astro enchaîne les patchs 7.4.x, pas d'annonce thèmes Shopify ni GSAP/Lenis/p5.js. Pas de nouvel article Ben's Bites.",
-              "url": "https://voidzero.dev/",
-              "source": "VoidZero, Astro, Shopify",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : Qwen-SVG, un modèle qui génère image, animation, texte et son en pur SVG (657 pts)",
-              "resume": "Alibaba montre des scènes animées (keyframes CSS, animateTransform) et même de l'audio décodé en JS, le tout dans un seul fichier SVG éditable : intéressant pour tes animations vectorielles.",
-              "url": "https://news.ycombinator.com/item?id=50837516",
-              "source": "Hacker News / QwenLM",
-              "important": false
-            },
-            {
-              "titre": "HN : Cloudflare forcé de retirer son résolveur 1.1.1.1 de Belgique (1 102 pts, 666 com.)",
-              "resume": "Gros débat sur le blocage DNS imposé par la justice ; ne touche pas tes sites derrière Cloudflare, seulement le résolveur public.",
-              "url": "https://news.ycombinator.com/item?id=50836021",
-              "source": "Hacker News / Cloudflare",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Codrops lance Discover, un annuaire d'outils et d'expériences du web créatif",
-              "resume": "Successeur de la Collective : outils, librairies WebGL, typos, templates triés à la main, classés par thème (WebGL & 3D, Animation & Motion…), avec newsletter hebdo.",
-              "url": "https://tympanus.net/codrops/2026/12/10/introducing-discover/",
-              "source": "Codrops",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "B.Y.O.B.",
-              "resume": "Catégorie non indiquée — 09/12/2026 (fiche : https://www.siteinspire.com/website/13696-byob)",
-              "url": "https://byobmag.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Fellowship",
-              "resume": "Catégorie non indiquée — 09/12/2026 (fiche : https://www.siteinspire.com/website/13691-fellowship)",
-              "url": "https://fellowship.tv/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Hot Lunch",
-              "resume": "Catégorie non indiquée — 09/12/2026 (fiche : https://www.siteinspire.com/website/13689-hot-lunch)",
-              "url": "https://hotlunch.co/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "OffBall 25",
-              "resume": "Catégorie non indiquée — 09/12/2026 (fiche : https://www.siteinspire.com/website/13690-offball-25)",
-              "url": "https://2026.offball.news/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Berry eReader",
-              "resume": "Catégorie non indiquée — 23/11/2026 (fiche : https://www.siteinspire.com/website/13688-berry-ereader)",
-              "url": "https://berryreader.com/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "GitLab 19.2+ cache des instructions pour agents IA dans chaque page d'issue",
-              "resume": "Un bloc invisible (display:none) dit aux agents de lire README/AGENTS.md et d'utiliser glab, avec un lien non figé vers gitlab.com, sans option pour le couper ; si tu pointes un agent vers une issue GitLab, traite la page comme une entrée non fiable.",
-              "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-              "source": "DeraPage (402 pts sur HN)",
-              "important": false
-            },
-            {
-              "titre": "GitHub Sponsors a gardé les dons ponctuels comme « frais » (2 911 pts sur HN)",
-              "resume": "OpenFreeMap montre que les dons one-time étaient comptés en frais GitHub et seuls les 6 % reversés, depuis 2024 ; si tu reçois des dons via Sponsors, compare ton flux d'activité à l'export CSV.",
-              "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-              "source": "hyperknot",
               "important": false
             }
           ]
