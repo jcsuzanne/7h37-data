@@ -1,6 +1,146 @@
 {
-  "maj": "2026-12-18T07:55:00+04:00",
+  "maj": "2026-12-19T07:55:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-19",
+      "titre": "Veille front — samedi 19 décembre — Sanity Studio v7 · Gemini Helium",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "Sanity Studio v7 est sorti (passé sous le radar le 14/12)",
+              "resume": "Le Studio ne charge plus que le code des fonctionnalités utilisées (~30 % plus rapide au chargement), schémas inchangés : la plupart des projets migrent avec npm install sanity@latest, avec un codemod pour les imports. Même salve : Durable Functions et fonctions appelables depuis le Studio (tokens gardés côté serveur). À tester sur une branche de ton projet Astro + Sanity.",
+              "url": "https://www.sanity.io/blog/december-releases-2026",
+              "source": "Sanity",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Google sort Gemini Helium",
+              "resume": "Modèle rapide et économique (1,50 $ / 7,50 $ le million de tokens, 1 M de contexte), +56 pts sur Code Arena WebDev par rapport à Hydrogen et deux fois moins d'actions non demandées dans le code. Dispo dans l'API, AI Studio et Antigravity : une option bon marché pour des sous-agents ou de l'itération UI.",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+              "source": "Google (599 pts sur HN)",
+              "important": false
+            },
+            {
+              "titre": "Calme côté Vite, Astro, Shopify, WordPress, GSAP, Lenis et p5.js",
+              "resume": "Pas de version majeure ni d'annonce importante depuis hier dans ces écosystèmes.",
+              "url": "https://voidzero.dev/",
+              "source": "VoidZero, Astro, Shopify, WordPress",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : « Lies, Damned Lies, and AI Benchmarks » (479 pts, 174 com.)",
+              "resume": "Billet de Hamel Husain sur les raisons de se méfier des benchmarks maison des modèles.",
+              "url": "https://news.ycombinator.com/item?id=50948647",
+              "source": "Hacker News / hamel.dev",
+              "important": false
+            },
+            {
+              "titre": "HN : Anthropic publie Rattle, un langage type Rust vérifié formellement (566 pts, 356 com.)",
+              "resume": "Research preview non maintenue : compilateur vérifié jusqu'au binaire x86, avec des skills pour faire écrire les preuves par un agent.",
+              "url": "https://news.ycombinator.com/item?id=50953345",
+              "source": "Hacker News / GitHub",
+              "important": false
+            },
+            {
+              "titre": "Ask HN : « What is the point of LICENCE in the AI age? » (137 pts, 208 com.)",
+              "resume": "Débat sur l'utilité des licences open source quand les modèles s'entraînent et réécrivent du code librement.",
+              "url": "https://news.ycombinator.com/item?id=50954030",
+              "source": "Hacker News",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Technology as Emotion : le site d'Emotion Agency pensé comme un seul monde",
+              "resume": "Making-of Codrops du 18/12 : un site construit comme une seule scène 3D, avec un essaim de particules au-dessus d'un lac.",
+              "url": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
+              "source": "Codrops",
+              "important": false
+            },
+            {
+              "titre": "Chrome 161 (Dev) teste color-mix() avec une ou plusieurs couleurs",
+              "resume": "Byte CSS-Tricks du 17/12 : color-mix() pourrait accepter un nombre variable de couleurs.",
+              "url": "https://css-tricks.com/byte-218/",
+              "source": "CSS-Tricks",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Palé Hall",
+              "resume": "Catégorie non indiquée — 17/12/2026 (fiche : https://www.siteinspire.com/website/13700-pale-hall)",
+              "url": "https://palehall.co.uk/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Alma Cecilia Suarez",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
+              "url": "https://almaceciliasuarez.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Lost Memories",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
+              "url": "https://lostmemories.space/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Mercati Culturali Pordenone",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
+              "url": "https://mercaticulturalipordenone.it/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Eunjeong Yoo",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
+              "url": "https://eunjeongyoo.com/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Contabo piraté, certains clients prévenus un mois plus tard (306 pts sur HN)",
+              "resume": "Intrusion les 13-14/11, nouveau « chemin d'accès » annoncé le 17/12 sans détails : si un client a un VPS chez eux, rotation des clés et vérification des serveurs.",
+              "url": "https://chalmovsky.com/posts/contabo",
+              "source": "chalmovsky.com",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "titre": "Veille front — vendredi 18 décembre — Faille critique PHP · Safari 27.3 massif",
@@ -827,146 +967,6 @@
               "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
               "url": "https://arch.bard.edu/",
               "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "titre": "Veille front — samedi 12 décembre — GPT-6.3 Astra · WP 7.2 : breaking changes dev",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "WordPress 7.2 : le Dev Blog détaille ce qui casse côté thèmes et blocs",
-              "resume": "Récap du 11/12 : Interactivity API durcie (IDs de directives à trois tirets obligatoires, sinon data-wp-watch/init/run sont ignorés ; la négation ! n'appelle plus une fonction ; data-wp-ignore supprimé), révisions REST qui ne renvoient plus que les metas déclarées pour les révisions, et paquets @wordpress/* embarqués à mettre à jour puis rebuilder. Autres pièges : WP_DEBUG passe à true par défaut en environnement local et un simple fichier .git coupe les mises à jour auto ; à vérifier sur tes blocs Block Studio / Timber avant de laisser filer la 7.2 chez tes clients.",
-              "url": "https://developer.wordpress.org/news/2026/12/whats-new-for-developers-december-2026/",
-              "source": "WordPress Developer Blog",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "OpenAI sort GPT-6.3 Astra, avec un « persistent mode » dans Codex",
-              "resume": "Nouveau modèle phare (11/12), disponible dans ChatGPT, Codex et l'API au même tarif que la 6.2 (8 $ / 40 $ le million de tokens) ; OpenAI le donne devant Claude Fable 5.2 sur Terminal-Bench 4.1 pour bien moins cher par tâche, et ses relecteurs ont préféré ses sites générés à ceux de la 6.2 dans près de 4 cas sur 5. Le persistent mode laisse l'agent travailler des heures sur une seule demande : à comparer avec Claude Code sur une vraie tâche front avant de conclure, ce sont des benchmarks maison.",
-              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-              "source": "OpenAI",
-              "important": true
-            },
-            {
-              "titre": "Firefox 162 rend Baseline les View Transitions entre pages",
-              "resume": "Avec cette version, les transitions de vue cross-document et background-clip: border-area deviennent Baseline. Concrètement, tu peux animer les changements de page de tes sites WordPress ou Shopify multi-pages en CSS, sans passer par un routeur JS ou Barba.",
-              "url": "https://css-tricks.com/byte-213/",
-              "source": "CSS-Tricks / MDN",
-              "important": false
-            },
-            {
-              "titre": "Crush, l'agent de code en terminal de Charm, passe en 1.0",
-              "resume": "Outil open source multi-fournisseurs qui peut désormais piloter un vrai terminal interactif et te rendre la main pour un mot de passe ou un commit, avec une compaction de contexte qui garde la fin de session mot pour mot. Une alternative à tester si tu veux un agent CLI non lié à un seul modèle.",
-              "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-              "source": "GitHub / Charm",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « Dario Amodei wants to destroy open LLMs through the TRACE Act? » (1 602 pts, 779 com.)",
-              "resume": "Un billet accuse le patron d'Anthropic de soutenir un projet de loi défavorable aux modèles open-weight ; le fil le plus commenté du jour, avec des avis très partagés sur la régulation de l'IA.",
-              "url": "https://news.ycombinator.com/item?id=50852005",
-              "source": "Hacker News / impidev",
-              "important": false
-            },
-            {
-              "titre": "HN : OpenFace, une archive permanente des modèles d'IA open source (766 pts)",
-              "resume": "Projet qui veut conserver durablement les poids des modèles ouverts au cas où ils disparaîtraient des plateformes d'origine.",
-              "url": "https://news.ycombinator.com/item?id=50850418",
-              "source": "Hacker News / openface.co",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Derek Henry : relier le physique et le numérique par le design",
-              "resume": "Spotlight Codrops du 11/12 sur le parcours et les projets d'un designer basé à Amsterdam.",
-              "url": "https://tympanus.net/codrops/2026/12/11/derek-henry/",
-              "source": "Codrops",
-              "important": false
-            },
-            {
-              "titre": "7 CSS Features For Concise Code",
-              "resume": "Preethi passe en revue des règles CSS modernes qui raccourcissent les feuilles de style en 2026 : bon pense-bête pour ton starter Shopify.",
-              "url": "https://css-tricks.com/7-css-features-for-concise-code/",
-              "source": "CSS-Tricks",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Mercati Culturali Pordenone",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
-              "url": "https://mercaticulturalipordenone.it/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Eunjeong Yoo",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
-              "url": "https://eunjeongyoo.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Bard Architecture",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
-              "url": "https://arch.bard.edu/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Dylan Blaty",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13699-dylan-blaty)",
-              "url": "https://dylanblaty.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Dazed 100 MENA",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13692-dazed-100-mena)",
-              "url": "https://dazed100.dazed.me/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "Brèche HashiCorp : silence radio depuis près de 48 h (325 pts sur HN)",
-              "resume": "Suite de l'incident d'hier : aucune mise à jour publique, et une rumeur non confirmée évoque une consigne de silence venue d'IBM ; les utilisateurs de Terraform s'inquiètent d'un risque supply chain sur les modules.",
-              "url": "https://news.ycombinator.com/item?id=50852885",
-              "source": "Hacker News / Gergely Orosz",
               "important": false
             }
           ]
