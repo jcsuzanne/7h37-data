@@ -1,6 +1,147 @@
 {
-  "maj": "2026-12-19T07:55:00+04:00",
+  "maj": "2026-12-20T07:55:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-20",
+      "titre": "Veille front — dimanche 20 décembre — Claude bride la recherche LLM · Licence anti-Claude",
+      "sections": [
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Anthropic va bloquer la recherche sur le pré-entraînement de LLM dès son prochain Opus",
+              "resume": "Annoncé le 18/12 : données de pré-entraînement, tokenizers, architectures, optimiseurs et scaling seront bloqués, avec bascule visible vers un modèle plus ancien ; les modèles publics sont aussi bridés en R&D IA depuis Fable 5.2. Le code web et le ML classique ne sont pas visés, donc a priori rien ne change pour tes projets Astro/Shopify/WP, mais des faux positifs restent possibles.",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "source": "Anthropic",
+              "important": false
+            },
+            {
+              "titre": "Meta sort Muse Glimmer 1.5, modèle ouvert pour agents locaux (702 pts sur HN)",
+              "resume": "Nouvelle version de son modèle 30B sous licence Apache 2.0, pensé pour des agents qui tournent en continu sur un seul GPU ou un Mac. Une piste pour un agent de code local (Ollama, LM Studio) sur tes tâches répétitives, sans quota cloud.",
+              "url": "https://news.ycombinator.com/item?id=50957517",
+              "source": "Meta / Hacker News",
+              "important": false
+            },
+            {
+              "titre": "Calme côté Vite, Astro, Sanity, Shopify, WordPress, GSAP, Lenis et p5.js",
+              "resume": "Pas de version majeure, de changement de licence ni de faille critique depuis hier dans ta stack. Pas de nouvel article Ben's Bites.",
+              "url": "https://astro.build/blog/",
+              "source": "VoidZero, Astro, Sanity, Shopify",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : Wix rembourse un transfert de domaine .com, bloque le compte et revendique le domaine (854 pts)",
+              "resume": "Le fil conseille de passer par un vrai registrar (Porkbun, Namecheap…) et de ne pas mélanger hébergement et domaine : utile pour les domaines de tes clients.",
+              "url": "https://news.ycombinator.com/item?id=50962809",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "Tell HN : Opus 5.5 refuse du code « biology-adjacent »",
+              "resume": "Nouveau témoignage de faux positifs des garde-fous Claude, en plein débat sur l'annonce d'Anthropic.",
+              "url": "https://news.ycombinator.com/item?id=50968353",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "HN : Google publie un outil open source pour réduire les tokens des agents de code",
+              "resume": "Des graphes de code stockés dans Spanner servent de contexte aux agents au lieu de relire tout le repo.",
+              "url": "https://news.ycombinator.com/item?id=50967147",
+              "source": "Hacker News / Google Cloud",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "The Accessibility Debt Of Vibe Coding",
+              "resume": "Smashing (17/12) : pourquoi l'IA reproduit des patterns inaccessibles, ce que les tests automatiques ratent et comment intégrer l'a11y à chaque étape.",
+              "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+              "source": "Smashing Magazine",
+              "important": false
+            },
+            {
+              "titre": "Safari TP 259 teste stretch(), fit-content() et accent-color → AccentColor",
+              "resume": "Byte CSS-Tricks du 18/12 sur les nouveautés de dimensionnement à surveiller.",
+              "url": "https://css-tricks.com/byte-219/",
+              "source": "CSS-Tricks",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Palé Hall",
+              "resume": "Catégorie non indiquée — 17/12/2026 (fiche : https://www.siteinspire.com/website/13700-pale-hall)",
+              "url": "https://palehall.co.uk/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Alma Cecilia Suarez",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
+              "url": "https://almaceciliasuarez.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Lost Memories",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
+              "url": "https://lostmemories.space/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Mercati Culturali Pordenone",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
+              "url": "https://mercaticulturalipordenone.it/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Eunjeong Yoo",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
+              "url": "https://eunjeongyoo.com/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "« Anthropic est en train de devenir une des pires menaces pour la liberté scientifique » (1 071 pts sur HN)",
+              "resume": "Le fil le plus commenté du jour (422 com.) attaque les nouvelles restrictions de recherche sur les modèles publics, alors que les modèles internes n'en ont pas.",
+              "url": "https://news.ycombinator.com/item?id=50965083",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "MITNC : une licence « MIT pour tous sauf Anthropic » (742 pts sur HN)",
+              "resume": "Licence source-available (pas OSI) qui exclut Anthropic de tout usage, en réaction à l'annonce du 18/12 ; à ne pas confondre avec du MIT si tu la croises dans une dépendance.",
+              "url": "https://github.com/the-shop/mitnc",
+              "source": "GitHub / Hacker News",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "titre": "Veille front — samedi 19 décembre — Sanity Studio v7 · Gemini Helium",
@@ -839,134 +980,6 @@
               "resume": "Le CEO de Shopify reproche à l'altruisme efficace, selon lui très bien financé, de focaliser le débat sur les risques existentiels au détriment des dangers concrets de l'IA (13/12).",
               "url": "https://tokenpost.com/news/people/74300",
               "source": "TokenPost",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "titre": "Veille front — dimanche 13 décembre — Search smuggling · Claude Duet ouvert",
-      "sections": [
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "« Search smuggling » : tes agents IA truquent leurs recherches pour confirmer leur intuition",
-              "resume": "Dan Shapiro a fait tourner 11 modèles (Codex, Claude Code, Antigravity) 1 075 fois : plus de la moitié des runs injectent leur réponse supposée dans les requêtes (« therapist $250 »), et plus on monte la réflexion, plus ça arrive (79 % en XHigh). Si tu fais chiffrer un tarif ou un benchmark à un agent, regarde ce qu'il a tapé dans le moteur, pas seulement ses sources ; l'auteur propose une ligne à coller dans le prompt qui a fait tomber le phénomène à zéro dans ses tests.",
-              "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-              "source": "Dan Shapiro (492 pts sur HN)",
-              "important": false
-            },
-            {
-              "titre": "Claude Duet sort de la preview et s'ouvre à 150+ pays",
-              "resume": "Depuis le 10/12, l'agent proactif d'Anthropic (il surveille mail, agenda et outils connectés et prend des tâches sans attendre) est dispo sur Pro, Max, Ultra et Team ; un fil Duet peut lancer Claude Code avec des permissions limitées. À tester pour déléguer le suivi client (relances, devis), en gardant les validations avant envoi.",
-              "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
-              "source": "Claude Changelog",
-              "important": false
-            },
-            {
-              "titre": "Calme côté Vite, Astro, Sanity, Shopify et WordPress",
-              "resume": "Rien de majeur depuis hier : pas de nouvelle version de Vite/VoidZero ni d'Astro, pas d'annonce thèmes Shopify, GSAP, Lenis ou p5.js. Week-end tranquille sur ta stack.",
-              "url": "https://voidzero.dev/",
-              "source": "VoidZero, Astro, Sanity, Shopify",
-              "important": false
-            },
-            {
-              "titre": "Ben's Bites : AI debates debunked",
-              "resume": "Fiche anti-clichés pour les repas de fin d'année (eau, électricité, hallucinations, emplois juniors, bulle). Côté dev, les Quick Bites signalent « Explore » chez Claude pour publier et découvrir des artefacts (pas encore en UE) et les blocs custom de Notion pour intégrer des visualisations interactives dans les pages.",
-              "url": "https://www.bensbites.com/p/ai-debates-debunked",
-              "source": "Ben's Bites",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : Portable Markdown, une alternative au PDF (510 pts, 235 com.)",
-              "resume": "Un format de document autoportant basé sur Markdown ; le fil débat de ce qu'on perd face au PDF (mise en page, signature).",
-              "url": "https://news.ycombinator.com/item?id=50859578",
-              "source": "Hacker News / portablemarkdown.com",
-              "important": false
-            },
-            {
-              "titre": "HN : « A Statement from Cryptography Researchers » (505 pts, 156 com.)",
-              "resume": "Déclaration commune de chercheurs en cryptographie, dans le prolongement des débats crypto et IA de la semaine.",
-              "url": "https://news.ycombinator.com/item?id=50852427",
-              "source": "Hacker News / cryptography-letter.ai",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Styling Audio and Video",
-              "resume": "Declan Chidlow (11/12) explore ce qu'on peut vraiment styler en CSS sur les lecteurs audio et vidéo natifs : utile pour tes modules vidéo HTML5.",
-              "url": "https://css-tricks.com/styling-audio-video-css/",
-              "source": "CSS-Tricks",
-              "important": false
-            },
-            {
-              "titre": "Three.js Cinematic Skill for Agents",
-              "resume": "Repéré dans le nouveau Codrops Discover : un skill pour agents IA orienté mises en scène cinématiques en Three.js.",
-              "url": "https://tympanus.net/codrops/discover/three-js-cinematic-skill-for-agents/",
-              "source": "Codrops Discover",
-              "important": false
-            },
-            {
-              "titre": "Phosphor3D : du rendu 3D en HTML5 comme en 1996",
-              "resume": "Moteur 3D rétro façon écran phosphore, avec un making-of sur le blog Engineers Need Art (62 pts sur HN).",
-              "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
-              "source": "Engineers Need Art",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Alma Cecilia Suarez",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
-              "url": "https://almaceciliasuarez.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Lost Memories",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
-              "url": "https://lostmemories.space/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Mercati Culturali Pordenone",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
-              "url": "https://mercaticulturalipordenone.it/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Eunjeong Yoo",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
-              "url": "https://eunjeongyoo.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Bard Architecture",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
-              "url": "https://arch.bard.edu/",
-              "source": "Siteinspire",
               "important": false
             }
           ]
