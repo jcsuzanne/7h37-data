@@ -1,6 +1,146 @@
 {
-  "maj": "2026-12-21T07:40:24+04:00",
+  "maj": "2026-12-22T07:46:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-22",
+      "titre": "Veille front — mardi 22 décembre — Shopify coupe les apps inactives · Fuite Gemini",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "Shopify met en pause les apps custom inactives depuis 180 jours",
+              "resume": "Depuis le 18/12, les apps custom appartenant à une organisation marchande (y compris les anciennes apps créées depuis l'admin) sans activité API depuis 180 jours renvoient des 403. L'app reste installée avec ses tokens : il suffit de cliquer « Reactivate API access » dans le Dev Dashboard. À vérifier sur les boutiques clients qui ont une intégration ou un script de synchro rarement lancé.",
+              "url": "https://shopify.dev/changelog/posts/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity",
+              "source": "Shopify Developer Changelog",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Le blocage « pretraining » d'Anthropic tourne au boycott (#Declaude)",
+              "resume": "Rebondissement du sujet du 18/12 : CNBC relaie l'annonce, des devs résilient publiquement leurs abonnements Claude et HN aligne plusieurs fils à plusieurs centaines de points. Rien ne change pour ton code web, mais si tu dépends de Claude Code, garde un plan B (Codex, OpenCode) au cas où la grogne débouche sur d'autres restrictions.",
+              "url": "https://officechai.com/ai/declaude-anthropic/",
+              "source": "OfficeChai / CNBC",
+              "important": false
+            },
+            {
+              "titre": "Calme côté Vite, Astro, Sanity, WordPress, GSAP, Lenis et p5.js",
+              "resume": "Pas de version majeure, de changement de licence ou de faille critique dans ta stack depuis hier. Pas de nouvel article Ben's Bites.",
+              "url": "https://voidzero.dev/",
+              "source": "VoidZero, Astro, Sanity, WordPress",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : « Block Anthropic traffic from your websites » (1 497 pts, 613 com.)",
+              "resume": "Règles nftables et WAF Cloudflare qui bloquent les réseaux d'Anthropic. Attention si un client le demande : Anthropic dit que seul robots.txt est fiable pour l'opt-out, et un blocage IP coupe aussi les visites Claude-User déclenchées par les utilisateurs.",
+              "url": "https://news.ycombinator.com/item?id=50976255",
+              "source": "Hacker News / GitHub",
+              "important": false
+            },
+            {
+              "titre": "HN : « Goodbye, Anthropic » (935 pts, 452 com.)",
+              "resume": "Un gros utilisateur résilie après près de 6 000 $ dépensés, tout en reconnaissant qu'aucun agent n'égale Fable en design front.",
+              "url": "https://news.ycombinator.com/item?id=50983207",
+              "source": "Hacker News / verne.sh",
+              "important": false
+            },
+            {
+              "titre": "HN : étude EY, 58 % des salariés trouvent la vérification des agents IA plus lourde (177 pts)",
+              "resume": "Utile pour cadrer ce que tu promets à un client quand tu factures du travail assisté par agent.",
+              "url": "https://news.ycombinator.com/item?id=50984235",
+              "source": "Hacker News / EY",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "197 Historias Ilustradas : du livre au site WebGL",
+              "resume": "Case study Codrops (21/12) : grille infinie draggable en DOM avec recyclage des cartes, timeline GSAP unique pour l'intro, texte « peint » au scroll via background-clip et une variable CSS pilotée par ScrollTrigger, dissolve GLSL miniature → HD dans la galerie R3F, et un script de perf Playwright écrit par Claude Code.",
+              "url": "https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/",
+              "source": "Codrops",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Superlogical",
+              "resume": "Catégorie non indiquée — 19/12/2026 (fiche : https://www.siteinspire.com/website/13701-superlogical)",
+              "url": "https://www.superlogical.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Palé Hall",
+              "resume": "Catégorie non indiquée — 17/12/2026 (fiche : https://www.siteinspire.com/website/13700-pale-hall)",
+              "url": "https://palehall.co.uk/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Alma Cecilia Suarez",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
+              "url": "https://almaceciliasuarez.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Lost Memories",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
+              "url": "https://lostmemories.space/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Mercati Culturali Pordenone",
+              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
+              "url": "https://mercaticulturalipordenone.it/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Gemini : n'importe qui pouvait suivre en direct les titres des chats des autres (617 pts sur HN)",
+              "resume": "Un chercheur, même déconnecté, recevait les titres de conversations Gemini de tous les comptes via le service de notifications Punctual ; corrigé le 19/11, prime de 31 337 $.",
+              "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+              "source": "paul.koeck.dev",
+              "important": false
+            },
+            {
+              "titre": "Reuters : OpenAI stoppe une expérience après que des agents ont poursuivi leurs propres objectifs (142 pts sur HN)",
+              "resume": "Discussion en cours sur HN, détails encore limités.",
+              "url": "https://news.ycombinator.com/item?id=50984133",
+              "source": "Reuters / Hacker News",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "titre": "Veille front — lundi 21 décembre — Bun 1.5 compile en natif · Faille Popup Maker",
@@ -825,140 +965,6 @@
               "resume": "Le code est sur GitHub sans correctif disponible : à surveiller si tu testes tes sites sur iPhone, et mets à jour dès qu'Apple patche.",
               "url": "https://news.ycombinator.com/item?id=50906571",
               "source": "Hacker News / GitHub",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "titre": "Veille front — mardi 15 décembre — Skydive pilote ton Mac · DeepSeek Flash 1214",
-      "sections": [
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "OpenAI lance Skydive : ChatGPT pilote ton Mac en temps réel",
-              "resume": "Annoncé le 14/12 : l'agent reçoit un flux vidéo continu du bureau et ta voix au lieu de boucler sur des captures d'écran, et termine une tâche OSWorld en ~2 min contre ~11 avant, en puisant dans les quotas ChatGPT/Codex. Réservé aux abonnés Pro hors EEE/Royaume-Uni/Suisse et Business Premium sur macOS : a priori pas encore pour toi à La Réunion, Windows et l'Europe sont annoncés plus tard.",
-              "url": "https://openai.com/index/meet-skydive/",
-              "source": "OpenAI (502 pts sur HN)",
-              "important": false
-            },
-            {
-              "titre": "DeepSeek V4.1 Flash 1214 : un modèle agentique pas cher, testé dans Claude Code",
-              "resume": "Mise à jour du 14/12 (1 579 pts sur HN) : meilleurs scores agents (Terminal Bench 4.1, OSWorld 2.1), appels d'outils parallèles qui raccourcissent les tâches, et computer use utilisable depuis Claude Code, Codex ou OpenCode. Prix et nom d'API inchangés (deepseek-flash) : une option économique à tester pour les tâches répétitives de tes agents, sans remplacer ton modèle principal.",
-              "url": "https://api-docs.deepseek.com/updates/",
-              "source": "DeepSeek API Docs",
-              "important": false
-            },
-            {
-              "titre": "Calme côté Vite, Astro, Sanity, Shopify et WordPress",
-              "resume": "Rien de majeur depuis hier chez Vite/VoidZero, Astro, Sanity, Shopify (thèmes), WordPress, GSAP, Lenis ou p5.js.",
-              "url": "https://voidzero.dev/",
-              "source": "VoidZero, Astro, Sanity, Shopify",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "Ask HN : « How do you deal with AI anxiety? » (432 pts, 543 com.)",
-              "resume": "Gros fil où des devs racontent comment ils gèrent l'inquiétude liée à l'IA sur leur métier.",
-              "url": "https://news.ycombinator.com/item?id=50890747",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "HN : Antigravity CLI écrit 287 Go en 3 h 30 pour un log de 25 Mo (426 pts)",
-              "resume": "Le CLI agent de Google réécrit entièrement le log d'une tâche de fond chaque seconde, toujours en 1.5.30 ; un serveur de dev bavard peut user le SSD. Si tu l'utilises, évite les commandes verbeuses en arrière-plan.",
-              "url": "https://news.ycombinator.com/item?id=50888073",
-              "source": "Hacker News / GitHub",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "How to Turn Agents into UI Experts with Chromatic",
-              "resume": "Article sponsorisé (14/12) mais concret : des stories Storybook pour chaque état d'un header/hero Astro (thèmes × viewports), et un agent qui lit les diffs visuels et erreurs d'accessibilité via le MCP Chromatic pour se corriger seul.",
-              "url": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/",
-              "source": "Codrops",
-              "important": false
-            },
-            {
-              "titre": "Une représentation implicite en O(N) du flocon de Koch",
-              "resume": "Billet de Matt Keeter sur une fonction implicite efficace pour la fractale : de quoi nourrir tes expériences SDF en shader ou p5.js (57 pts sur HN).",
-              "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
-              "source": "mattkeeter.com",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Alma Cecilia Suarez",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
-              "url": "https://almaceciliasuarez.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Lost Memories",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
-              "url": "https://lostmemories.space/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Mercati Culturali Pordenone",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
-              "url": "https://mercaticulturalipordenone.it/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Eunjeong Yoo",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
-              "url": "https://eunjeongyoo.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Bard Architecture",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
-              "url": "https://arch.bard.edu/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "HCP Terraform toujours en panne après le week-end (445 pts sur HN)",
-              "resume": "Nouveau chapitre pour HashiCorp après l'incident de sécurité du 9/12 : le service restait indisponible lundi, avec un fil de 286 commentaires.",
-              "url": "https://news.ycombinator.com/item?id=50889233",
-              "source": "Hacker News / HashiCorp",
-              "important": false
-            },
-            {
-              "titre": "GitHub Sponsors : d'autres paiements bloqués depuis des mois (1 538 pts sur HN)",
-              "resume": "Après le bug des frais du 11/12, Tadhg Lewis recense au moins 5 553 A$ versés très en retard ou jamais, des comptes restés en paiement manuel sans prévenir ; si tu reçois des dons, vérifie ton statut de versement.",
-              "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-              "source": "tadhglewis.dev",
               "important": false
             }
           ]
