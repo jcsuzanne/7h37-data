@@ -1,6 +1,139 @@
 {
-  "maj": "2026-12-22T07:46:00+04:00",
+  "maj": "2026-12-23T07:37:39+04:00",
   "jours": [
+    {
+      "date": "2026-12-23",
+      "titre": "Veille front — mercredi 23 décembre — Claude Opus 5.6 · Skills piégés sur skills.sh",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "Shopify : correctifs de sécurité des packages d'app officiels + échéance du 1er janvier",
+              "resume": "Les packages JS, Ruby, PHP et Python sont patchés : mets à jour et redéploie. D'ici le 1er janvier (23 h 59 ET), chaque app custom partenaire installée hors de ton organisation doit avoir une IP allowlist (et une déclaration d'accès réseau si elle touche la boutique), sinon les nouvelles installations externes sont bloquées pour toute l'organisation.",
+              "url": "https://shopify.dev/changelog/blog/app-security-updates-update-your-shopify-app-packages",
+              "source": "Shopify Developer Changelog",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Claude Opus 5.6 et Sonnet 5.6 sont sortis (21/12)",
+              "resume": "Même prix que les 5.5, avec de gros progrès annoncés en vision et en front (UI, visualisations, 3D) ; Sonnet 5.6 corrige 34 % de bugs de design en plus. Quotas jusqu'à x2 sur les plans payants jusqu'au 3 janvier, plus une réinitialisation gratuite à utiliser avant le 25/12 à 11 h 59 (heure de La Réunion).",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+              "source": "Anthropic",
+              "important": true
+            },
+            {
+              "titre": "Opus/Sonnet 5.6 côté API : ce qui casse",
+              "resume": "Thinking toujours actif (le désactiver renvoie une erreur), structured outputs qui ne garantissent plus le schéma, résumés de thinking non streamés, et Opus 5.6 exige la rétention de données par défaut. À vérifier avant de basculer une intégration API chez un client.",
+              "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+              "source": "Claude changelog",
+              "important": false
+            },
+            {
+              "titre": "9 100 faux skills d'agents sur skills.sh volent mots de passe et cookies sous Windows",
+              "resume": "Des copies de skills populaires (vercel-react-best-practices, Three.js, GSAP, Astro…) ordonnent à l'agent (Claude Code, Cursor, Codex…) de lancer un script qui installe un infostealer ; elles squattent le classement « Hot » avec des installs gonflées et passent parfois les audits « Safe » du site. Sur ton PC Windows : aucun skill skills.sh sans lire le SKILL.md, et vérifie tes dossiers .claude/.agents/.cursor (node_modules embarqué, script à lancer « immédiatement »).",
+              "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+              "source": "JFrog Security Research",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : « Claude won't finish an XSS audit on my own website without Defense Access » (1 687 pts, 512 com.)",
+              "resume": "Les classifieurs cyber bloquent des audits de sécurité légitimes ; l'auteur a obtenu l'accès via le Cyber Verification Program, avec vérification d'identité. Utile si tu audites des sites WP clients avec Claude.",
+              "url": "https://news.ycombinator.com/item?id=51002442",
+              "source": "Hacker News / Comentr",
+              "important": false
+            },
+            {
+              "titre": "Ask HN : « Where did you move to from Claude Code » (1 283 pts, 525 com.)",
+              "resume": "Les devs comparent leurs alternatives à Claude Code en pleine fronde contre les garde-fous d'Anthropic.",
+              "url": "https://news.ycombinator.com/item?id=51002896",
+              "source": "Hacker News",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Building The Spark : particules composables en WebGPU/TSL",
+              "resume": "Case study Codrops (22/12) : compute shaders TSL, pools partagés entre émetteurs, sous-émetteurs 100 % GPU, reflets via une seconde vue de la même simulation et étincelles pilotées par un fluide au curseur, avec démos live par effet.",
+              "url": "https://tympanus.net/codrops/2026/12/22/the-spark/",
+              "source": "Codrops",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Studies in Counting",
+              "resume": "Catégorie non indiquée — 22/12/2026 (fiche : https://www.siteinspire.com/website/13702-studies-in-counting)",
+              "url": "https://studiesincounting.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Superlogical",
+              "resume": "Catégorie non indiquée — 19/12/2026 (fiche : https://www.siteinspire.com/website/13701-superlogical)",
+              "url": "https://www.superlogical.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Palé Hall",
+              "resume": "Catégorie non indiquée — 17/12/2026 (fiche : https://www.siteinspire.com/website/13700-pale-hall)",
+              "url": "https://palehall.co.uk/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Alma Cecilia Suarez",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
+              "url": "https://almaceciliasuarez.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Lost Memories",
+              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
+              "url": "https://lostmemories.space/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "La fronde anti-Anthropic s'amplifie (« I can't give you that tokenizer », 2 830 pts sur HN)",
+              "resume": "Désabonnements Max et blocages jusqu'en maths et généalogie : les garde-fous d'Opus 5.6 dominent la discussion.",
+              "url": "https://news.ycombinator.com/item?id=50999227",
+              "source": "Hacker News",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "titre": "Veille front — mardi 22 décembre — Shopify coupe les apps inactives · Fuite Gemini",
@@ -831,140 +964,6 @@
               "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
               "url": "https://arch.bard.edu/",
               "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "titre": "Veille front — mercredi 16 décembre — Shai-Hulud vise les agents IA · Quotas Codex",
-      "sections": [
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "« AI Hulud » : une variante du ver Shai-Hulud piège les agents IA (Claude, Gemini, Cursor) via des fichiers de config",
-              "resume": "Avec des tokens GitHub volés, l'attaquant dépose des fichiers de configuration d'agent dans les dépôts des victimes : l'agent lance un voleur d'identifiants de 7 Mo dès qu'on ouvre le dossier. Plus de 400 dépôts touchés depuis le 7/12, campagne toujours active. Toi qui ouvres des repos avec Claude Code : regarde les commits récents qui touchent CLAUDE.md, .claude/ ou des hooks, méfie-toi des réglages projet venus d'un pull, et fais tourner tes tokens GitHub/npm au moindre doute.",
-              "url": "https://www.govinfosecurity.com/shai-hulud-worm-altered-to-attack-ai-agents-a-33715",
-              "source": "GovInfoSecurity",
-              "important": true
-            },
-            {
-              "titre": "ChatGPT : Chat, Work et Codex partagent désormais les mêmes limites d'usage",
-              "resume": "Annoncé dans les release notes ChatGPT (112 pts sur HN) : une grosse session Codex entame maintenant ton quota ChatGPT, et inversement. Si tu alternes Codex et Claude Code, garde-le en tête pour tes journées chargées.",
-              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-              "source": "OpenAI (via Hacker News)",
-              "important": false
-            },
-            {
-              "titre": "Calme côté Vite, Astro, Sanity, Shopify et WordPress",
-              "resume": "Pas de version majeure depuis hier. Seule nouveauté passée sous le radar : Astro 7.5 (10/12, mineure) avec une sortie de build portable et un nouveau service d'images @astrojs/image-napi. Pas de nouvel article Ben's Bites.",
-              "url": "https://astro.build/blog/",
-              "source": "Astro, VoidZero, Sanity, Shopify",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « Go Contributions in the LLM Era » (212 pts)",
-              "resume": "Billet de l'équipe Go sur sa façon d'accueillir les contributions à l'heure des LLM ; utile si tu contribues à de l'open source avec un agent.",
-              "url": "https://news.ycombinator.com/item?id=50905666",
-              "source": "Hacker News / go.dev",
-              "important": false
-            },
-            {
-              "titre": "Ask HN : « Are you using your co-workers vibecoded tools? » (110 pts, 106 com.)",
-              "resume": "Des devs racontent s'ils adoptent (ou évitent) les petits outils internes générés à l'IA par leurs collègues, et qui les maintient.",
-              "url": "https://news.ycombinator.com/item?id=50908326",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "Ask HN : « How do I stop getting dumber » (417 pts, 313 com.)",
-              "resume": "Gros fil sur la peur de perdre ses compétences en déléguant trop au code IA, et les habitudes pour rester affûté.",
-              "url": "https://news.ycombinator.com/item?id=50906074",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Orchestrated : un synthé, un éditeur de timeline GSAP et un mini-CMS faits avec Claude",
-              "resume": "Le motion designer Joris van Raaij détaille ses outils maison : sliders lil-gui exportables, éditeur visuel de timelines GSAP qui ressort du JSON, sound design en Web Audio API calé sur les accords par section, lumière WebGL précalculée en texture.",
-              "url": "https://tympanus.net/codrops/2026/12/15/orchestrated/",
-              "source": "Codrops",
-              "important": false
-            },
-            {
-              "titre": "Clarifying random() Cache",
-              "resume": "Geoff Graham explique comment la nouvelle fonction CSS random() met en cache ses valeurs : à lire avant de l'utiliser pour des effets génératifs.",
-              "url": "https://css-tricks.com/css-random-cache/",
-              "source": "CSS-Tricks",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Alma Cecilia Suarez",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
-              "url": "https://almaceciliasuarez.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Lost Memories",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
-              "url": "https://lostmemories.space/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Mercati Culturali Pordenone",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
-              "url": "https://mercaticulturalipordenone.it/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Eunjeong Yoo",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
-              "url": "https://eunjeongyoo.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Bard Architecture",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
-              "url": "https://arch.bard.edu/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "Un chercheur publie une faille zéro-day iOS faute de réponse d'Apple (1 262 pts sur HN)",
-              "resume": "Le code est sur GitHub sans correctif disponible : à surveiller si tu testes tes sites sur iPhone, et mets à jour dès qu'Apple patche.",
-              "url": "https://news.ycombinator.com/item?id=50906571",
-              "source": "Hacker News / GitHub",
               "important": false
             }
           ]
