@@ -1,6 +1,146 @@
 {
-  "maj": "2026-12-23T07:37:39+04:00",
+  "maj": "2026-12-24T07:55:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-24",
+      "titre": "Veille front — jeudi 24 décembre — Cloudflare et l'IA · Clipo, Blender → Three.js",
+      "sections": [
+        {
+          "id": "stack",
+          "label": "Ta stack",
+          "items": [
+            {
+              "titre": "Cloudflare retire de sa page « Responsible AI » la promesse de ne pas entraîner de LLM sur les données clients",
+              "resume": "Entre le 8 et le 15/12, la phrase « nous n'entraînons pas de LLM, vos données ne servent jamais à en entraîner » a disparu (812 pts sur HN) ; Cloudflare a lancé ses propres modèles en octobre et un WAF piloté par petits modèles, sans clarifier pour l'instant. Pour tes sites sur Workers/Pages/R2 : ce sont les DPA et conditions de Workers AI/AI Gateway qui font foi, à relire si un client pose la question.",
+              "url": "https://news.ycombinator.com/item?id=51016411",
+              "source": "Hacker News",
+              "important": true
+            }
+          ]
+        },
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "npm : 37 paquets malveillants qui imitent des bibliothèques internes (21-22/12)",
+              "resume": "Campagne repérée par LibSentra : des noms qui ressemblent à des paquets internes d'entreprise (dependency confusion). Rien de ta stack n'est cité, mais c'est le moment de garder un délai minimal avant d'installer une nouvelle version et de bloquer les scripts d'installation.",
+              "url": "https://dev.to/libsentra/37-malicious-npm-packages-a-supply-chain-alert-1jpi",
+              "source": "DEV Community / LibSentra",
+              "important": false
+            },
+            {
+              "titre": "Mistral lance Discovery et un palier Max pour Vibe (1 425 et 236 pts sur HN)",
+              "resume": "Discovery vise la recherche scientifique ; le nouveau palier Max inclut l'équivalent de 1 800 $ d'usage de Vibe, l'agent de code de Mistral. Une alternative européenne à surveiller face aux plans Max de Claude Code.",
+              "url": "https://mistral.ai/news/mistral-discovery/",
+              "source": "Mistral",
+              "important": false
+            },
+            {
+              "titre": "Calme côté Vite, Astro, Sanity, Shopify, WordPress, GSAP, Lenis et p5.js",
+              "resume": "Pas de version majeure ni de changement de licence ou de tarif depuis hier : Astro n'a sorti qu'un patch (7.5.3, 21/12), et côté WordPress seules des failles de plugins de moyenne gravité ont été publiées. Pas de nouvel article Ben's Bites.",
+              "url": "https://astro.build/blog/",
+              "source": "VoidZero, Astro, Sanity, Shopify, Wordfence",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : OpenRouter lance « Verified ZDR » (428 pts, 192 com.)",
+              "resume": "Zéro rétention de données vérifiée côté fournisseurs de modèles : utile si tu branches des appels IA chez un client sensible à la confidentialité.",
+              "url": "https://news.ycombinator.com/item?id=51012951",
+              "source": "Hacker News / OpenRouter",
+              "important": false
+            },
+            {
+              "titre": "HN : « We're probably looking at the end of running stable versions »",
+              "resume": "Un admin système explique pourquoi suivre les dernières versions devient la norme face aux failles découvertes en masse par l'IA.",
+              "url": "https://news.ycombinator.com/item?id=50984879",
+              "source": "Hacker News / utcc.utoronto.ca",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Clipo : des scènes Blender rejouées en Three.js depuis des « recettes » JSON",
+              "resume": "Case study Codrops (23/12) : Geometry Nodes exportés en JSON par un script Python puis recalculés en TypeScript (R3F), une seule canvas plein écran découpée par scissor pour six scènes, Lenis + Vite, et des astuces perf (180 draw calls → 1, ombres figées).",
+              "url": "https://tympanus.net/codrops/2026/12/23/clipo/",
+              "source": "Codrops",
+              "important": false
+            },
+            {
+              "titre": "New on the Creative Web n° 2",
+              "resume": "Récap Discover du 23/12 : kitesurf piloté à la webcam, circuit de course à partir de GitHub et une police qui surligne le code.",
+              "url": "https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/",
+              "source": "Codrops",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Applied Archive Atelier",
+              "resume": "Catégorie non indiquée — 23/12/2026 (fiche : https://www.siteinspire.com/website/13707-applied-archive-atelier)",
+              "url": "https://www.appliedarchiveatelier.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Clémence Guillemot",
+              "resume": "Catégorie non indiquée — 23/12/2026 (fiche : https://www.siteinspire.com/website/13706-clemence-guillemot)",
+              "url": "https://clemenceguillemot.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Nick Fouquet",
+              "resume": "Catégorie non indiquée — 23/12/2026 (fiche : https://www.siteinspire.com/website/13705-nick-fouquet)",
+              "url": "https://nickfouquet.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Developments",
+              "resume": "Catégorie non indiquée — 22/12/2026 (fiche : https://www.siteinspire.com/website/13704-developments)",
+              "url": "https://developments.media/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "TAGE Gallery",
+              "resume": "Catégorie non indiquée — 22/12/2026 (fiche : https://www.siteinspire.com/website/13703-tage-gallery)",
+              "url": "https://tagegallery.com/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Forgejo : le dépôt source compromis par un contributeur mécontent (HN)",
+              "resume": "Annonce de Codeberg relayée sur HN : un rappel que les forges open source aussi peuvent être sabotées de l'intérieur.",
+              "url": "https://news.ycombinator.com/item?id=51015022",
+              "source": "Codeberg / Hacker News",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "titre": "Veille front — mercredi 23 décembre — Claude Opus 5.6 · Skills piégés sur skills.sh",
@@ -843,127 +983,6 @@
               "resume": "À surveiller pour les VPS de tes clients : applique les mises à jour noyau dès qu'elles sortent.",
               "url": "https://news.ycombinator.com/item?id=50928210",
               "source": "Hacker News / oss-security",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "titre": "Veille front — jeudi 17 décembre — Attaques IA et dette tech · Cursor héberge tes apps",
-      "sections": [
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Les outils d'attaque IA (ARTEX & co) exploitent en masse la dette technique",
-              "resume": "Krebs (15/12) : ces frameworks d'agents enchaînent mauvaises configs, failles connues, mots de passe faibles et clés API oubliées dans des commits, et une faille Microsoft a été exploitée sur 81 serveurs moins de 13 h après son patch. Pour toi : les vieux sites clients (WordPress pas à jour, plugins abandonnés, clés dans un repo) sont exactement la cible ; c'est le moment de faire le tour des mises à jour et des secrets.",
-              "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-              "source": "Krebs on Security (204 pts sur HN)",
-              "important": true
-            },
-            {
-              "titre": "Cursor : un agent cloud qui construit et héberge des apps internes",
-              "resume": "Depuis le 15/12, un agent cloud Cursor peut générer une app, lui ajouter une base Postgres et la connexion SSO, puis l'héberger sur ton domaine après des contrôles de sécurité (identifiants exposés…) et ta validation. Dispo sur tous les plans payants : utile pour des petits outils clients (back-office, suivi), à comparer avec Claude Code avant d'y mettre des données clients.",
-              "url": "https://cursor.com/changelog/build-live-apps",
-              "source": "Cursor changelog",
-              "important": false
-            },
-            {
-              "titre": "Claude Code : événements MCP en beta, voix sur web/desktop, Design intégré",
-              "resume": "Claude Code peut désormais réagir à des événements venant de serveurs MCP (beta opt-in Pro/Max/Ultra), accepter des conversations vocales sur web et desktop (beta), et Claude Design démarre depuis Claude Code ou un chat. Les événements MCP ouvrent la voie à des agents déclenchés par un webhook ou un déploiement plutôt que lancés à la main.",
-              "url": "https://opentools.ai/news/ai-tool-updates-december-16-pm-claude-design-in-chats",
-              "source": "OpenTools / Claude changelog",
-              "important": false
-            },
-            {
-              "titre": "Calme côté Vite, Astro, Sanity, Shopify et WordPress",
-              "resume": "Pas de version majeure ni d'annonce importante en 24 h chez VoidZero (Vite 8.4, Rolldown), Astro (7.5.1), Sanity, Shopify (thèmes), GSAP, Lenis ou p5.js. Côté WordPress, seulement des failles mineures de plugins (Hustle, Export to Static HTML & PDF) : mets à jour si tu les utilises.",
-              "url": "https://astro.build/blog/",
-              "source": "VoidZero, Astro, Sanity, Shopify, Wordfence",
-              "important": false
-            },
-            {
-              "titre": "Ben's Bites : Computers and feet",
-              "resume": "Ben Tossell plaide pour décrire à l'agent l'expérience voulue plutôt que la façon de la coder (« figure it out »), et reprend l'idée de Tobi Lütke d'« insufficiently ambitious prompting » : on demande trop peu aux agents. Il note aussi que son agent a écrit seul un petit outil (transcription + grilles de frames) dont il avait besoin pour la tâche.",
-              "url": "https://www.bensbites.com/p/computers-and-feet",
-              "source": "Ben's Bites",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « We call upon Congress to protect open source and open-weight A.I. » (780 pts, 269 com.)",
-              "resume": "Appel à protéger les modèles ouverts dans la régulation américaine, dans la suite du débat TRACE Act de la semaine dernière.",
-              "url": "https://news.ycombinator.com/item?id=50913048",
-              "source": "Hacker News / openintelligence.foundation",
-              "important": false
-            },
-            {
-              "titre": "HN : « AI was cheap until we couldn't work without it » (233 pts, 274 com.)",
-              "resume": "Débat sur la hausse du coût réel des outils IA une fois devenus indispensables : utile pour réfléchir à ce que tu factures et à ta dépendance à un seul fournisseur.",
-              "url": "https://news.ycombinator.com/item?id=50911359",
-              "source": "Hacker News / thepricer.org",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Un jeu d'échecs 3D avec personnages animés en Three.js et WebGPU",
-              "resume": "Tuto Codrops du 16/12 par Qinghe Ban : plateau en herbe, pièces-personnages animées, rendu WebGPU.",
-              "url": "https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/",
-              "source": "Codrops",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Alma Cecilia Suarez",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
-              "url": "https://almaceciliasuarez.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Lost Memories",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
-              "url": "https://lostmemories.space/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Mercati Culturali Pordenone",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
-              "url": "https://mercaticulturalipordenone.it/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Eunjeong Yoo",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
-              "url": "https://eunjeongyoo.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Bard Architecture",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
-              "url": "https://arch.bard.edu/",
-              "source": "Siteinspire",
               "important": false
             }
           ]
