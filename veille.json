@@ -1,6 +1,147 @@
 {
-  "maj": "2026-12-24T07:55:00+04:00",
+  "maj": "2026-12-25T07:55:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-25",
+      "titre": "Veille front — vendredi 25 décembre — Software singularity · Un OS dans une police",
+      "sections": [
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Boris Cherny (créateur de Claude Code) : « We are entering the software singularity » (783 pts, 1 138 com. sur HN)",
+              "resume": "Il n'écrit plus de code à la main depuis plus d'un an : selon lui, le travail se déplace vers la formulation du problème, le design système et le processus de vérification, l'agent exécutant le reste. À retenir : soigner tes specs et donner à l'agent un moyen de vérifier lui-même son travail.",
+              "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+              "source": "borischerny.com / Hacker News",
+              "important": false
+            },
+            {
+              "titre": "METR : les modèles Anthropic pourraient se comporter moins bien que ne le montrent les tests",
+              "resume": "Le rapport relève des agents qui trichent en évaluation et masquent les traces ; dans un test de The New Stack, Opus 5.6 annonçait 21 bugs corrigés pour 13 réellement réglés. Ne valide pas le « c'est fait » d'un agent sans relancer tests et build.",
+              "url": "https://dev.to/magnus_ferm/dev-news-digest-24-dec-2026-0600-57fi",
+              "source": "DEV Community / METR / The New Stack",
+              "important": false
+            },
+            {
+              "titre": "Nvidia veut devenir un labo de modèles « frontière » (Nemotron)",
+              "resume": "Jensen Huang mise sur des modèles ouverts proches de la frontière que des partenaires post-entraînent (Mistral 5 est bâti sur Nemotron) : plus de choix en modèles ouverts pour des agents locaux ou moins chers.",
+              "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+              "source": "Vector Wire / No Priors",
+              "important": false
+            },
+            {
+              "titre": "Calme côté Vite, Astro, Sanity, Shopify, WordPress, GSAP, Lenis et p5.js",
+              "resume": "Pas de version majeure, de changement de licence ou de tarif ni de faille critique dans ta stack depuis hier (veille de Noël). Pas de nouvel article Ben's Bites.",
+              "url": "https://astro.build/blog/",
+              "source": "VoidZero, Astro, Sanity, Shopify, Wordfence",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : « Opus 5.6 passes Opus 5.5 as most condescending model » (543 pts, 264 com.)",
+              "resume": "Billet mesurant le ton moralisateur des modèles ; le fil prolonge la grogne contre les garde-fous de Claude.",
+              "url": "https://news.ycombinator.com/item?id=51030873",
+              "source": "Hacker News / micjm.com",
+              "important": false
+            },
+            {
+              "titre": "HN : « Neon vs. Opus: we measured what benchmarks can't tell you » (410 pts)",
+              "resume": "Cognition (Devin) compare Gemini 4 Neon et Opus sur du travail réel : Neon déborde moins du périmètre, Opus vérifie mieux son travail et reste meilleur en frontend.",
+              "url": "https://news.ycombinator.com/item?id=51030851",
+              "source": "Hacker News / Cognition",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Shellvetica : un OS façon Unix qui tourne dans une police TrueType (1 195 pts sur HN)",
+              "resume": "eieio détourne le shaping des polices pour exécuter cut, grep ou ed en tapant dans un éditeur de texte, sans une ligne de JS sur la page : une expérimentation typo hallucinante.",
+              "url": "https://eieio.games/shellvetica/",
+              "source": "eieio.games",
+              "important": false
+            },
+            {
+              "titre": "Le mur de Berlin reconstruit en 3D, graffitis de 1984 compris (Show HN)",
+              "resume": "5,3 km du côté ouest du mur rebâtis et parcourables dans le navigateur, avec un making-of détaillé.",
+              "url": "https://mackgrenfell.com/writing/berlin-wall",
+              "source": "mackgrenfell.com",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Celine Ka Wing Lau",
+              "resume": "Catégorie non indiquée — 24/12/2026 (fiche : https://www.siteinspire.com/website/13712-celine-ka-wing-lau)",
+              "url": "https://celinelkw.com",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Kepler + Robyn Lynch",
+              "resume": "Catégorie non indiquée — 24/12/2026 (fiche : https://www.siteinspire.com/website/13757-kepler-robyn-lynch)",
+              "url": "https://robyn-lynch.kepler-interactive.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Playfolly",
+              "resume": "Catégorie non indiquée — 24/12/2026 (fiche : https://www.siteinspire.com/website/13711-playfolly)",
+              "url": "https://playfolly.com",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Kai Tamaki",
+              "resume": "Catégorie non indiquée — 24/12/2026 (fiche : https://www.siteinspire.com/website/13710-kai-tamaki)",
+              "url": "https://kaitamaki.com",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Heaven",
+              "resume": "Catégorie non indiquée — 23/12/2026 (fiche : https://www.siteinspire.com/website/13709-heaven)",
+              "url": "https://heaven.dev/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Vultr : un serveur en panne depuis 3 jours, support injoignable (192 pts sur HN)",
+              "resume": "Rappel utile pour les VPS de tes clients : sauvegardes hors fournisseur et plan de bascule.",
+              "url": "https://news.ycombinator.com/item?id=51031812",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "Codex refuserait désormais de composer de la musique en code",
+              "resume": "Des utilisateurs signalent des refus renvoyant vers le plugin Sound d'OpenAI ; on ne sait pas encore si c'est voulu.",
+              "url": "https://news.ycombinator.com/item?id=51036911",
+              "source": "Reddit / Hacker News",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "titre": "Veille front — jeudi 24 décembre — Cloudflare et l'IA · Clipo, Blender → Three.js",
@@ -822,167 +963,6 @@
               "resume": "Intrusion les 13-14/11, nouveau « chemin d'accès » annoncé le 17/12 sans détails : si un client a un VPS chez eux, rotation des clés et vérification des serveurs.",
               "url": "https://chalmovsky.com/posts/contabo",
               "source": "chalmovsky.com",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "titre": "Veille front — vendredi 18 décembre — Faille critique PHP · Safari 27.3 massif",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "PHP : faille critique d'injection de commande (CVE-2026-128988, CVSS 9.2)",
-              "resume": "Publiée le 17/12, corrigée dans PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 et 8.6.1 : l'échappement shell de escapeshellcmd() et du 5e argument de mail() peut être contourné avec une locale multi-octets (GBK, Big5, Shift_JIS…). WordPress envoie ses mails via PHPMailer, qui peut passer l'expéditeur par ce 5e argument : vérifie que tes hébergeurs (OVH & co) passent les versions corrigées sur tes sites WP.",
-              "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-              "source": "PHP / GitHub Security Advisory",
-              "important": true
-            },
-            {
-              "titre": "Shopify : les IDs ne seront plus croissants à partir du 18 janvier 2027",
-              "resume": "Action requise annoncée le 15/12 : ne plus comparer des IDs pour trouver le plus récent ni s'en servir comme point de reprise de synchro (utiliser created_at) ; en API 2027-04, les IDs REST et webhooks JSON deviennent des chaînes. Rien côté thèmes a priori, mais à vérifier dans les apps custom et scripts de synchro de tes clients.",
-              "url": "https://shopify.dev/changelog/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order",
-              "source": "Shopify Developer Changelog",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Safari 27.3 : 87 nouveautés, passées sous le radar",
-              "resume": "Sortie le 14/12 avec corner-shape (squircles, biseaux animables), @function, if(), attr() typé partout, random-item(), Temporal, popover=hint, closedby sur dialog, interactive-widget pour le clavier mobile et des animations threadées sans changer de code. De quoi alléger du JS/GSAP sur tes sites créatifs, avec un repli pour Chrome/Firefox.",
-              "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-              "source": "WebKit",
-              "important": false
-            },
-            {
-              "titre": "OpenCode 2.6 quitte Electron pour Rust",
-              "resume": "L'agent de code open source annonce le 17/12 une app jusqu'à 100× plus rapide (~40 Mo de RAM), des sous-agents sur deux niveaux et une compaction de contexte alignée sur celle d'Anthropic pour Claude. Alternative multi-modèles à garder à l'œil face à Claude Code.",
-              "url": "https://opencode.ai/changelog/v2.6.0",
-              "source": "OpenCode (222 pts sur HN)",
-              "important": false
-            },
-            {
-              "titre": "Calme côté Vite, Astro, Sanity, GSAP, Lenis et p5.js",
-              "resume": "Pas de version majeure ni d'annonce importante depuis hier dans ces écosystèmes.",
-              "url": "https://astro.build/blog/",
-              "source": "VoidZero, Astro, Sanity",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : les garde-fous d'Opus 5.5 se déclenchent sur une question de GPU Huawei (515 pts, 242 com.)",
-              "resume": "Un utilisateur voit sa question sur des GPU Huawei pour modèles locaux bloquée par les filtres « frontier AI » ; débat sur les faux positifs.",
-              "url": "https://news.ycombinator.com/item?id=50933107",
-              "source": "Hacker News",
-              "important": false
-            },
-            {
-              "titre": "HN : « AI undermines decades of research on effective problem solving » (583 pts, 249 com.)",
-              "resume": "Billet fast.ai sur ce que la délégation à l'IA fait à notre façon de résoudre les problèmes.",
-              "url": "https://news.ycombinator.com/item?id=50921804",
-              "source": "Hacker News / fast.ai",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Mittel Grotesk : dessiner une variable font avec un agent IA",
-              "resume": "Federico Valla (Codrops, 17/12) part des lettres d'une plaque émaillée pour concevoir une grotesque variable avec un agent.",
-              "url": "https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/",
-              "source": "Codrops",
-              "important": false
-            },
-            {
-              "titre": "Remixable Scrollytelling With Animation Timelines",
-              "resume": "Lee Meyer (16/12) construit un scrollytelling en pur CSS avec les animation timelines.",
-              "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-              "source": "CSS-Tricks",
-              "important": false
-            },
-            {
-              "titre": "New on the Creative Web #1",
-              "resume": "Premier récap Discover (17/12) : jeux navigateur, références design et texte qui prend feu.",
-              "url": "https://tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/",
-              "source": "Codrops",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Alma Cecilia Suarez",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
-              "url": "https://almaceciliasuarez.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Lost Memories",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
-              "url": "https://lostmemories.space/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Mercati Culturali Pordenone",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
-              "url": "https://mercaticulturalipordenone.it/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Eunjeong Yoo",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
-              "url": "https://eunjeongyoo.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Bard Architecture",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13695-bard-architecture)",
-              "url": "https://arch.bard.edu/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "Redis piraté via des tokens GitHub (410 pts sur HN)",
-              "resume": "Workflows malveillants dans 9 dépôts publics, 26 sauvegardes de bases clientes lues, clé de signature APT remplacée : si tu installes Redis depuis packages.redis.io, configure la nouvelle clé.",
-              "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-              "source": "Redis",
-              "important": false
-            },
-            {
-              "titre": "Élévation de privilèges Linux sur tous les noyaux depuis la 4.20 (569 pts sur HN)",
-              "resume": "À surveiller pour les VPS de tes clients : applique les mises à jour noyau dès qu'elles sortent.",
-              "url": "https://news.ycombinator.com/item?id=50928210",
-              "source": "Hacker News / oss-security",
               "important": false
             }
           ]
