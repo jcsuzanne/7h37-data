@@ -1,6 +1,126 @@
 {
-  "maj": "2026-12-25T07:55:00+04:00",
+  "maj": "2026-12-26T08:05:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-26",
+      "titre": "Veille front — samedi 26 décembre — Opus 5.6 n°1 à 10 % du coût · Backdoor via relais IA",
+      "sections": [
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Artificial Analysis : Opus 5.6 prend la 1re place de l'Intelligence Index",
+              "resume": "Opus 5.6 (max) passe devant Fable 5.2, et en effort « xhigh » il l'égale pour environ 10 % du coût par tâche (prix au token inchangés, il consomme simplement moins de tokens). Dans Claude Code, il devance de peu Gemini 4 Neon sur l'indice des agents de code et hallucine nettement moins : pour toi, un effort « low/medium » suffit souvent et coûte bien moins cher.",
+              "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+              "source": "Artificial Analysis / Hacker News",
+              "important": false
+            },
+            {
+              "titre": "Calme côté Vite, Astro, Sanity, Shopify, WordPress, GSAP, Lenis et p5.js",
+              "resume": "Rien de majeur depuis hier (lendemain de Noël) : pas de version majeure, de changement de licence ou de tarif, ni de faille critique dans ta stack. Seul rappel : l'échéance Shopify du 1er janvier sur les apps custom (vue le 23/12). Pas de nouvel article Ben's Bites.",
+              "url": "https://shopify.dev/changelog/blog/app-security-updates-update-your-shopify-app-packages",
+              "source": "VoidZero, Astro, Sanity, Shopify, Wordfence",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : un employé d'Anthropic reconnaît l'excès de zèle d'Opus 5.6 sur les règles (235 pts, 135 com.)",
+              "resume": "Il admet que le modèle applique trop de garde-fous, y compris en interne, et que le correctif n'est pas encore là ; le fil accumule les blocages absurdes (généalogie, explication de code vulnérable). Si une tâche coince : reformuler, ou basculer temporairement de modèle.",
+              "url": "https://news.ycombinator.com/item?id=51053188",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "Ask HN : Anthropic utilise-t-il les sessions « opt-out » pour ses environnements RL ? (260 pts, 174 com.)",
+              "resume": "Un membre d'Anthropic répond que non, mais le fil rappelle que les sessions signalées par les systèmes de sécurité peuvent être conservées (jusqu'à 2 ans) même avec opt-out ou ZDR. À garder en tête avant de coller des données client sensibles.",
+              "url": "https://news.ycombinator.com/item?id=51050528",
+              "source": "Hacker News",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Remixable Scrollytelling With Animation Timelines",
+              "resume": "Pas de nouvel article Codrops depuis le 23/12, donc un rattrapage : Lee Meyer (CSS-Tricks, 16/12) construit un récit au scroll « à la carte » uniquement avec les animation timelines CSS, une alternative légère à ScrollTrigger pour certaines sections.",
+              "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+              "source": "CSS-Tricks",
+              "important": false
+            },
+            {
+              "titre": "Chrome 162 (Dev) teste line-clamp standard",
+              "resume": "Byte CSS-Tricks du 22/12 : la propriété line-clamp sans préfixe arrive en essai, de quoi abandonner à terme -webkit-line-clamp dans tes cartes produits et extraits.",
+              "url": "https://css-tricks.com/byte-220/",
+              "source": "CSS-Tricks",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Ourness",
+              "resume": "Catégorie non indiquée — 25/12/2026 (fiche : https://www.siteinspire.com/website/13715-ourness)",
+              "url": "https://ourness.com",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "United Carriers",
+              "resume": "Catégorie non indiquée — 24/12/2026 (fiche : https://www.siteinspire.com/website/13714-united-carriers)",
+              "url": "https://unitedcarriers.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Xanvier Allison",
+              "resume": "Catégorie non indiquée — 24/12/2026 (fiche : https://www.siteinspire.com/website/13713-xanvier-allison)",
+              "url": "http://xanvierallison.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Celine Ka Wing Lau",
+              "resume": "Catégorie non indiquée — 24/12/2026 (fiche : https://www.siteinspire.com/website/13712-celine-ka-wing-lau)",
+              "url": "https://celinelkw.com",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Kepler + Robyn Lynch",
+              "resume": "Catégorie non indiquée — 24/12/2026 (fiche : https://www.siteinspire.com/website/13757-kepler-robyn-lynch)",
+              "url": "https://robyn-lynch.kepler-interactive.com/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Backdoor découverte sur le laptop NixOS d'un dev, piste d'un relais d'API IA (532 pts, 419 com. sur HN)",
+              "resume": "Un faux service « nix-update » (tunnel inverse + exécution à distance) s'est installé sans laisser de trace ; parmi les pistes évoquées, un relais d'API IA tiers qui renverrait un appel d'outil malveillant à l'agent. Rappel : pas de proxy IA douteux, et un environnement isolé pour l'agent de code.",
+              "url": "https://news.ycombinator.com/item?id=51050196",
+              "source": "NixOS Discourse / Hacker News",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "titre": "Veille front — vendredi 25 décembre — Software singularity · Un OS dans une police",
@@ -823,146 +943,6 @@
               "resume": "Licence source-available (pas OSI) qui exclut Anthropic de tout usage, en réaction à l'annonce du 18/12 ; à ne pas confondre avec du MIT si tu la croises dans une dépendance.",
               "url": "https://github.com/the-shop/mitnc",
               "source": "GitHub / Hacker News",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "titre": "Veille front — samedi 19 décembre — Sanity Studio v7 · Gemini Helium",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "Sanity Studio v7 est sorti (passé sous le radar le 14/12)",
-              "resume": "Le Studio ne charge plus que le code des fonctionnalités utilisées (~30 % plus rapide au chargement), schémas inchangés : la plupart des projets migrent avec npm install sanity@latest, avec un codemod pour les imports. Même salve : Durable Functions et fonctions appelables depuis le Studio (tokens gardés côté serveur). À tester sur une branche de ton projet Astro + Sanity.",
-              "url": "https://www.sanity.io/blog/december-releases-2026",
-              "source": "Sanity",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Google sort Gemini Helium",
-              "resume": "Modèle rapide et économique (1,50 $ / 7,50 $ le million de tokens, 1 M de contexte), +56 pts sur Code Arena WebDev par rapport à Hydrogen et deux fois moins d'actions non demandées dans le code. Dispo dans l'API, AI Studio et Antigravity : une option bon marché pour des sous-agents ou de l'itération UI.",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-              "source": "Google (599 pts sur HN)",
-              "important": false
-            },
-            {
-              "titre": "Calme côté Vite, Astro, Shopify, WordPress, GSAP, Lenis et p5.js",
-              "resume": "Pas de version majeure ni d'annonce importante depuis hier dans ces écosystèmes.",
-              "url": "https://voidzero.dev/",
-              "source": "VoidZero, Astro, Shopify, WordPress",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « Lies, Damned Lies, and AI Benchmarks » (479 pts, 174 com.)",
-              "resume": "Billet de Hamel Husain sur les raisons de se méfier des benchmarks maison des modèles.",
-              "url": "https://news.ycombinator.com/item?id=50948647",
-              "source": "Hacker News / hamel.dev",
-              "important": false
-            },
-            {
-              "titre": "HN : Anthropic publie Rattle, un langage type Rust vérifié formellement (566 pts, 356 com.)",
-              "resume": "Research preview non maintenue : compilateur vérifié jusqu'au binaire x86, avec des skills pour faire écrire les preuves par un agent.",
-              "url": "https://news.ycombinator.com/item?id=50953345",
-              "source": "Hacker News / GitHub",
-              "important": false
-            },
-            {
-              "titre": "Ask HN : « What is the point of LICENCE in the AI age? » (137 pts, 208 com.)",
-              "resume": "Débat sur l'utilité des licences open source quand les modèles s'entraînent et réécrivent du code librement.",
-              "url": "https://news.ycombinator.com/item?id=50954030",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Technology as Emotion : le site d'Emotion Agency pensé comme un seul monde",
-              "resume": "Making-of Codrops du 18/12 : un site construit comme une seule scène 3D, avec un essaim de particules au-dessus d'un lac.",
-              "url": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
-              "source": "Codrops",
-              "important": false
-            },
-            {
-              "titre": "Chrome 161 (Dev) teste color-mix() avec une ou plusieurs couleurs",
-              "resume": "Byte CSS-Tricks du 17/12 : color-mix() pourrait accepter un nombre variable de couleurs.",
-              "url": "https://css-tricks.com/byte-218/",
-              "source": "CSS-Tricks",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Palé Hall",
-              "resume": "Catégorie non indiquée — 17/12/2026 (fiche : https://www.siteinspire.com/website/13700-pale-hall)",
-              "url": "https://palehall.co.uk/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Alma Cecilia Suarez",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
-              "url": "https://almaceciliasuarez.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Lost Memories",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
-              "url": "https://lostmemories.space/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Mercati Culturali Pordenone",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
-              "url": "https://mercaticulturalipordenone.it/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Eunjeong Yoo",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13693-eunjeong-yoo)",
-              "url": "https://eunjeongyoo.com/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "Contabo piraté, certains clients prévenus un mois plus tard (306 pts sur HN)",
-              "resume": "Intrusion les 13-14/11, nouveau « chemin d'accès » annoncé le 17/12 sans détails : si un client a un VPS chez eux, rotation des clés et vérification des serveurs.",
-              "url": "https://chalmovsky.com/posts/contabo",
-              "source": "chalmovsky.com",
               "important": false
             }
           ]
