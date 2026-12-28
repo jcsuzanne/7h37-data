@@ -1,6 +1,133 @@
 {
-  "maj": "2026-12-27T07:55:00+04:00",
+  "maj": "2026-12-28T07:45:52+04:00",
   "jours": [
+    {
+      "date": "2026-12-28",
+      "titre": "Veille front — lundi 28 décembre — Gemini bride la cryptanalyse · SHA-512 réduit",
+      "sections": [
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Google ajoute des garde-fous « cryptanalyse » à Gemini (27/12)",
+              "resume": "Gemini (Carbon, Neon) refusera désormais d'aider à affaiblir la cryptographie courante. Le portage vers le post-quantique, les revues de sécurité et l'usage des bibliothèques crypto restent autorisés. C'est la même logique que les blocages d'Opus 5.6 : prévois quelques refus inutiles si tes agents touchent au hachage, aux JWT ou aux signatures.",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "source": "Google DeepMind",
+              "important": false
+            },
+            {
+              "titre": "Collisions pratiques sur SHA-512 réduit à 37-38 tours (455 pts sur HN)",
+              "resume": "La version complète à 80 tours n'est pas touchée, donc rien à changer pour l'intégrité npm (sha512) ou les hashes SRI de tes thèmes. Le rythme des progrès plaide pour rester agile sur les algorithmes à long terme.",
+              "url": "https://news.ycombinator.com/item?id=51072633",
+              "source": "IACR ePrint / Hacker News",
+              "important": false
+            },
+            {
+              "titre": "Calme sur la stack",
+              "resume": "Rien de majeur depuis hier côté Vite, Astro, Sanity, Shopify, WordPress, GSAP, Lenis ou p5.js. Dernier rappel : l'échéance Shopify du 1er janvier (IP allowlist pour les apps custom) tombe dans 4 jours. Pas de nouvel article Ben's Bites.",
+              "url": "https://shopify.dev/changelog/blog/app-security-updates-update-your-shopify-app-packages",
+              "source": "VoidZero, Astro, Sanity, Shopify",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "« Pulling Up the Ladder, Locking Down the Future » (411 pts, 177 com. sur HN)",
+              "resume": "Josh Strange accuse Anthropic et OpenAI de restreindre l'usage de leurs modèles (interdiction du pretraining, garde-fous cyber) au détriment des petits acteurs, et défend les modèles ouverts.",
+              "url": "https://news.ycombinator.com/item?id=51074546",
+              "source": "Hacker News / joshstrange.com",
+              "important": false
+            },
+            {
+              "titre": "HN : « What is mutation testing? » (Stryker)",
+              "resume": "Le fil discute du mutation testing pour vérifier qu'une suite de tests attrape vraiment les bugs. Ça peut aider à contrôler les tests Vitest écrits par un agent.",
+              "url": "https://news.ycombinator.com/item?id=51071138",
+              "source": "Hacker News / Stryker",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Dither : un langage de creative coding (MIT Media Lab, 175 pts sur HN)",
+              "resume": "Un langage façon Processing avec maths vectorielles intégrées, compilation en shaders, rendu web ou natif, son et 3D. On peut l'essayer dans l'éditeur en ligne.",
+              "url": "https://dither-lang.netlify.app/",
+              "source": "MIT Media Lab",
+              "important": false
+            },
+            {
+              "titre": "Remplir n'importe quelle forme de motifs floraux procéduraux sans chevauchement (535 pts sur HN)",
+              "resume": "Un projet de recherche du MIT sur la génération de motifs floraux qui remplissent une forme. Une bonne source d'idées pour des sketches p5.js génératifs.",
+              "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+              "source": "MIT Media Lab",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Nuevo.Tokyo",
+              "resume": "Catégorie non indiquée — 27/12/2026 (fiche : https://www.siteinspire.com/website/13725-nuevotokyo)",
+              "url": "https://www.nuevo.tokyo",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Mosby’s Files",
+              "resume": "Catégorie non indiquée — 26/12/2026 (fiche : https://www.siteinspire.com/website/13724-mosbys-files)",
+              "url": "https://www.mosbyfiles.com",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "After Co.",
+              "resume": "Catégorie non indiquée — 26/12/2026 (fiche : https://www.siteinspire.com/website/13723-after-co)",
+              "url": "https://www.aftercollaborative.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "KEI",
+              "resume": "Catégorie non indiquée — 26/12/2026 (fiche : https://www.siteinspire.com/website/13722-kei)",
+              "url": "https://kei-inc.jp/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Choi Studio",
+              "resume": "Catégorie non indiquée — 26/12/2026 (fiche : https://www.siteinspire.com/website/13721-choi-studio)",
+              "url": "https://www.choistudio.com",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Le mot de l'année au Japon : « gyurareru », perdre son emploi à cause de l'IA (443 pts sur HN)",
+              "resume": "Ce mot dit bien l'inquiétude sur l'emploi qui a marqué 2026 et que l'on retrouve dans les fils HN de la semaine.",
+              "url": "https://news.ycombinator.com/item?id=51072023",
+              "source": "nippon.com / Hacker News",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "titre": "Veille front — dimanche 27 décembre — Opus 5.6 supprime du code · Sanity Studio v7",
@@ -809,139 +936,6 @@
               "resume": "Discussion en cours sur HN, détails encore limités.",
               "url": "https://news.ycombinator.com/item?id=50984133",
               "source": "Reuters / Hacker News",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "titre": "Veille front — lundi 21 décembre — Bun 1.5 compile en natif · Faille Popup Maker",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "WordPress : le flux de notifications de Popup Maker piraté (rattrapage du 14/12)",
-              "resume": "Un avis du tableau de bord exécutait du JS chez les admins connectés, installait un faux plugin « WP Uploads Manager » et créait des admins cachés ; versions 1.17.1 à 1.24.0, ~300 000 sites encore exposés. Si un client l'utilise : passe en 1.25.0 hors wp-admin (FTP/WP-CLI) et cherche des comptes admin inconnus.",
-              "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-              "source": "BleepingComputer",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Bun 1.5 compile JS/TS en code machine",
-              "resume": "Sortie le 18/12 : compilateur AOT (bun compile), type-checker, linter et formatter intégrés, bun test lance des tests Vitest ; Claude Code tourne déjà dessus (~40 % de mémoire et CPU en moins). Breaking changes (mode prod par défaut) ; pas un remplaçant de Vite, mais intéressant pour tes scripts et petits CLI.",
-              "url": "https://bun.com/blog/bun-v1.5",
-              "source": "Bun",
-              "important": true
-            },
-            {
-              "titre": "« Don't pay Claude API rates » (628 pts sur HN)",
-              "resume": "Sur l'index Artificial Analysis, seul Fable 5.2 est sur la frontière coût/intelligence : à prix au token égal, Claude consomme bien plus de tokens par tâche que GPT-6.3 Astra. Utile si tu factures ou intègres des appels API chez un client ; ne concerne pas l'abonnement Claude Code.",
-              "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-              "source": "lukasschwab.me",
-              "important": false
-            },
-            {
-              "titre": "Calme côté Vite, Astro, Sanity, Shopify, GSAP, Lenis et p5.js",
-              "resume": "Rien de majeur depuis hier : Astro reste en 7.5.2 (patch du 15/12), Sanity n'a publié qu'une mise à jour mineure de son serveur MCP (19/12).",
-              "url": "https://astro.build/blog/",
-              "source": "VoidZero, Astro, Sanity, Shopify",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « What code looks like when you're blind » (299 pts)",
-              "resume": "Un dev aveugle explique comment il lit le code au lecteur d'écran, avec l'indentation rendue par des tons.",
-              "url": "https://news.ycombinator.com/item?id=50965110",
-              "source": "Hacker News / quin.fyi",
-              "important": false
-            },
-            {
-              "titre": "HN : « Claudnt, a chatbot that refuses every request » (223 pts)",
-              "resume": "Parodie en réaction aux refus d'Opus 5.5.",
-              "url": "https://news.ycombinator.com/item?id=50972693",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Breaking Glass Transitions",
-              "resume": "Nouvelle démo Codrops (18/12) : slideshow où l'image se brise en éclats de verre, GSAP + Three.js TSL/WebGPU, code sur GitHub (codrops/BreakingGlassTransitions).",
-              "url": "https://tympanus.net/Demos/BreakingGlassTransitions/",
-              "source": "Codrops",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Superlogical",
-              "resume": "Catégorie non indiquée — 19/12/2026 (fiche : https://www.siteinspire.com/website/13701-superlogical)",
-              "url": "https://www.superlogical.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Palé Hall",
-              "resume": "Catégorie non indiquée — 17/12/2026 (fiche : https://www.siteinspire.com/website/13700-pale-hall)",
-              "url": "https://palehall.co.uk/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Alma Cecilia Suarez",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
-              "url": "https://almaceciliasuarez.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Lost Memories",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
-              "url": "https://lostmemories.space/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Mercati Culturali Pordenone",
-              "resume": "Catégorie non indiquée — 10/12/2026 (fiche : https://www.siteinspire.com/website/13698-mercati-culturali-pordenone)",
-              "url": "https://mercaticulturalipordenone.it/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "1Password : un faux recruteur à l'origine de la fuite",
-              "resume": "Post-mortem du 18/12 : un « exercice de code » piégé lancé sur une machine perso, rebond SSH vers le poste Linux pro, token GitHub volé et code malveillant en prod 24 min (données de clients US volées, coffres non touchés). Rappel : jamais de code de recruteur sur une machine qui accède aux repos clients.",
-              "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-              "source": "The Register",
               "important": false
             }
           ]
