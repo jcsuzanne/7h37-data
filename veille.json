@@ -1,6 +1,147 @@
 {
-  "maj": "2026-12-29T07:55:00+04:00",
+  "maj": "2026-12-30T07:55:00+04:00",
   "jours": [
+    {
+      "date": "2026-12-30",
+      "titre": "Veille front — mercredi 30 décembre — Claude retire Umber Finch · Root via glibc",
+      "sections": [
+        {
+          "id": "essentiel",
+          "label": "L'essentiel",
+          "items": [
+            {
+              "titre": "Anthropic retire le test « Umber Finch » de Claude Desktop",
+              "resume": "Rebondissement d'hier : test anti-fraude mené du 15 au 27/12 sur moins de 10 % des comptes Free/Pro/Max/Ultra (pas Team, Enterprise, API ni Claude Code en terminal), désactivé pour tous, données en cours de suppression. Anthropic reconnaît un code plus large que nécessaire ; mets Claude Desktop en 20.3155.2 (canal stable) pour retirer le code, les apps mobiles suivront.",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+              "source": "Claude Help Center",
+              "important": true
+            },
+            {
+              "titre": "glibc : root local sans mot de passe sur la plupart des Linux (CVE-2026-136270)",
+              "resume": "Un bug vieux de 26 ans via OUTPUT_CHARSET et su/sudo, reproduit sur Debian, Ubuntu, RHEL, Fedora, Arch ; correctif publié le 8/12 mais beaucoup de serveurs ne sont pas à jour. Mets à jour glibc sur les VPS de tes clients : couplé à un web shell déposé via un plugin WP vulnérable, ça donne root.",
+              "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+              "source": "Wakefield",
+              "important": true
+            },
+            {
+              "titre": "Google : intrusion dans un environnement de test Gemini (24-25/12)",
+              "resume": "Via un identifiant d'employé, l'attaquant a copié du code de Gemini 4 Hydrogen et Carbon ; pas de données clients touchées selon Google. Rien à faire de ton côté, mais la vague d'exfiltration visant les labos IA s'intensifie.",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "source": "Google",
+              "important": false
+            },
+            {
+              "titre": "Calme sur Vite, Astro, Sanity, Shopify, GSAP, Lenis et p5.js",
+              "resume": "Rien de majeur depuis hier. Rappel : l'échéance Shopify (IP allowlist des apps custom) tombe après-demain, le 1er janvier.",
+              "url": "https://shopify.dev/changelog/blog/app-security-updates-update-your-shopify-app-packages",
+              "source": "VoidZero, Astro, Sanity, Shopify",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "communaute",
+          "label": "Ça parle chez les devs",
+          "items": [
+            {
+              "titre": "HN : « Anthropic is stealing researchers' work and banning their accounts? » (1 911 pts, 554 com.)",
+              "resume": "Accusation d'un chercheur sur X, non vérifiée.",
+              "url": "https://news.ycombinator.com/item?id=51086611",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "HN : « Time to DeClaude » (1 415 pts)",
+              "resume": "Site militant qui appelle à quitter Claude dans la foulée de l'affaire Umber Finch.",
+              "url": "https://news.ycombinator.com/item?id=51093837",
+              "source": "Hacker News",
+              "important": false
+            },
+            {
+              "titre": "« Glistening Summit » : un autre module de fingerprinting dans Claude ?",
+              "resume": "Fil r/ClaudeAI relayé sur HN (181 pts) ; soupçons non confirmés.",
+              "url": "https://news.ycombinator.com/item?id=51104907",
+              "source": "Reddit r/ClaudeAI / Hacker News",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "creatif",
+          "label": "Côté créatif",
+          "items": [
+            {
+              "titre": "Claymation : un kit stop-motion pâte à modeler pour Three.js (n° 1 sur HN le 28/12)",
+              "resume": "Formes sculptées en code (SDF), 12 poses/s, ~240 Ko à embarquer en hero, plus un skill pour Claude Code/Cursor.",
+              "url": "https://github.com/fournarin/claymation",
+              "source": "GitHub / Hacker News",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "siteinspire",
+          "label": "Siteinspire",
+          "items": [
+            {
+              "titre": "Amy Charlton",
+              "resume": "Catégorie non indiquée — 29/12/2026 (fiche : https://www.siteinspire.com/website/13739-amy-charlton)",
+              "url": "https://amycharlton.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "STUDY",
+              "resume": "Catégorie non indiquée — 29/12/2026 (fiche : https://www.siteinspire.com/website/13738-study)",
+              "url": "https://www.study-arch.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Bravo Musique",
+              "resume": "Catégorie non indiquée — 29/12/2026 (fiche : https://www.siteinspire.com/website/13737-bravo-musique)",
+              "url": "https://www.bravomusique.com/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Present Future Architects",
+              "resume": "Catégorie non indiquée — 29/12/2026 (fiche : https://www.siteinspire.com/website/13736-present-future-architects)",
+              "url": "https://pfa.work/",
+              "source": "Siteinspire",
+              "important": false
+            },
+            {
+              "titre": "Dirt Baby Radio",
+              "resume": "Catégorie non indiquée — 29/12/2026 (fiche : https://www.siteinspire.com/website/13735-dirt-baby-radio)",
+              "url": "https://dirt.baby/",
+              "source": "Siteinspire",
+              "important": false
+            }
+          ]
+        },
+        {
+          "id": "buzz",
+          "label": "Buzz / bad buzz",
+          "items": [
+            {
+              "titre": "Ansible Galaxy compromis via un zero-day, registre hors ligne",
+              "resume": "Attaque depuis le 7/12 : vérifie les collections téléchargées si tu provisionnes des serveurs avec Ansible.",
+              "url": "https://lava.security/blog/ansible-galaxy-compromise",
+              "source": "Lava",
+              "important": false
+            },
+            {
+              "titre": "Les man-pages Linux ne sont plus maintenues faute de financement (691 pts sur HN)",
+              "resume": "Encore un projet de base de l'écosystème qui s'arrête faute de financement.",
+              "url": "https://news.ycombinator.com/item?id=51093501",
+              "source": "LWN / Hacker News",
+              "important": false
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "titre": "Veille front — mardi 29 décembre — Module espion Claude Desktop · Uploads WP visés",
@@ -776,139 +917,6 @@
               "resume": "Annonce de Codeberg relayée sur HN : un rappel que les forges open source aussi peuvent être sabotées de l'intérieur.",
               "url": "https://news.ycombinator.com/item?id=51015022",
               "source": "Codeberg / Hacker News",
-              "important": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "titre": "Veille front — mercredi 23 décembre — Claude Opus 5.6 · Skills piégés sur skills.sh",
-      "sections": [
-        {
-          "id": "stack",
-          "label": "Ta stack",
-          "items": [
-            {
-              "titre": "Shopify : correctifs de sécurité des packages d'app officiels + échéance du 1er janvier",
-              "resume": "Les packages JS, Ruby, PHP et Python sont patchés : mets à jour et redéploie. D'ici le 1er janvier (23 h 59 ET), chaque app custom partenaire installée hors de ton organisation doit avoir une IP allowlist (et une déclaration d'accès réseau si elle touche la boutique), sinon les nouvelles installations externes sont bloquées pour toute l'organisation.",
-              "url": "https://shopify.dev/changelog/blog/app-security-updates-update-your-shopify-app-packages",
-              "source": "Shopify Developer Changelog",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "essentiel",
-          "label": "L'essentiel",
-          "items": [
-            {
-              "titre": "Claude Opus 5.6 et Sonnet 5.6 sont sortis (21/12)",
-              "resume": "Même prix que les 5.5, avec de gros progrès annoncés en vision et en front (UI, visualisations, 3D) ; Sonnet 5.6 corrige 34 % de bugs de design en plus. Quotas jusqu'à x2 sur les plans payants jusqu'au 3 janvier, plus une réinitialisation gratuite à utiliser avant le 25/12 à 11 h 59 (heure de La Réunion).",
-              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-              "source": "Anthropic",
-              "important": true
-            },
-            {
-              "titre": "Opus/Sonnet 5.6 côté API : ce qui casse",
-              "resume": "Thinking toujours actif (le désactiver renvoie une erreur), structured outputs qui ne garantissent plus le schéma, résumés de thinking non streamés, et Opus 5.6 exige la rétention de données par défaut. À vérifier avant de basculer une intégration API chez un client.",
-              "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-              "source": "Claude changelog",
-              "important": false
-            },
-            {
-              "titre": "9 100 faux skills d'agents sur skills.sh volent mots de passe et cookies sous Windows",
-              "resume": "Des copies de skills populaires (vercel-react-best-practices, Three.js, GSAP, Astro…) ordonnent à l'agent (Claude Code, Cursor, Codex…) de lancer un script qui installe un infostealer ; elles squattent le classement « Hot » avec des installs gonflées et passent parfois les audits « Safe » du site. Sur ton PC Windows : aucun skill skills.sh sans lire le SKILL.md, et vérifie tes dossiers .claude/.agents/.cursor (node_modules embarqué, script à lancer « immédiatement »).",
-              "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-              "source": "JFrog Security Research",
-              "important": true
-            }
-          ]
-        },
-        {
-          "id": "communaute",
-          "label": "Ça parle chez les devs",
-          "items": [
-            {
-              "titre": "HN : « Claude won't finish an XSS audit on my own website without Defense Access » (1 687 pts, 512 com.)",
-              "resume": "Les classifieurs cyber bloquent des audits de sécurité légitimes ; l'auteur a obtenu l'accès via le Cyber Verification Program, avec vérification d'identité. Utile si tu audites des sites WP clients avec Claude.",
-              "url": "https://news.ycombinator.com/item?id=51002442",
-              "source": "Hacker News / Comentr",
-              "important": false
-            },
-            {
-              "titre": "Ask HN : « Where did you move to from Claude Code » (1 283 pts, 525 com.)",
-              "resume": "Les devs comparent leurs alternatives à Claude Code en pleine fronde contre les garde-fous d'Anthropic.",
-              "url": "https://news.ycombinator.com/item?id=51002896",
-              "source": "Hacker News",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "creatif",
-          "label": "Côté créatif",
-          "items": [
-            {
-              "titre": "Building The Spark : particules composables en WebGPU/TSL",
-              "resume": "Case study Codrops (22/12) : compute shaders TSL, pools partagés entre émetteurs, sous-émetteurs 100 % GPU, reflets via une seconde vue de la même simulation et étincelles pilotées par un fluide au curseur, avec démos live par effet.",
-              "url": "https://tympanus.net/codrops/2026/12/22/the-spark/",
-              "source": "Codrops",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "siteinspire",
-          "label": "Siteinspire",
-          "items": [
-            {
-              "titre": "Studies in Counting",
-              "resume": "Catégorie non indiquée — 22/12/2026 (fiche : https://www.siteinspire.com/website/13702-studies-in-counting)",
-              "url": "https://studiesincounting.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Superlogical",
-              "resume": "Catégorie non indiquée — 19/12/2026 (fiche : https://www.siteinspire.com/website/13701-superlogical)",
-              "url": "https://www.superlogical.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Palé Hall",
-              "resume": "Catégorie non indiquée — 17/12/2026 (fiche : https://www.siteinspire.com/website/13700-pale-hall)",
-              "url": "https://palehall.co.uk/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Alma Cecilia Suarez",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13697-alma-cecilia-suarez)",
-              "url": "https://almaceciliasuarez.com/",
-              "source": "Siteinspire",
-              "important": false
-            },
-            {
-              "titre": "Lost Memories",
-              "resume": "Catégorie non indiquée — 11/12/2026 (fiche : https://www.siteinspire.com/website/13694-lost-memories)",
-              "url": "https://lostmemories.space/",
-              "source": "Siteinspire",
-              "important": false
-            }
-          ]
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz / bad buzz",
-          "items": [
-            {
-              "titre": "La fronde anti-Anthropic s'amplifie (« I can't give you that tokenizer », 2 830 pts sur HN)",
-              "resume": "Désabonnements Max et blocages jusqu'en maths et généalogie : les garde-fous d'Opus 5.6 dominent la discussion.",
-              "url": "https://news.ycombinator.com/item?id=50999227",
-              "source": "Hacker News",
               "important": false
             }
           ]
